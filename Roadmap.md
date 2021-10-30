@@ -26,4 +26,4 @@
 * DirectX 12 Video API bindings and demo application (decoding and playback h.264 video stream)  
 
 # Unscheduled
-* first, complete mini game
+* first, complete minigame
