@@ -10,8 +10,20 @@
 * [vector graphics test](https://github.com/michal-z/zig-gamedev/tree/main/samples/vector_graphics_test)
 * [triangle](https://github.com/michal-z/zig-gamedev/tree/main/samples/triangle)
 
+### Libraries
+* DirectX 12 helper library (graphics)
+* Vector math library
+* PIX markers API for GPU profiling
+* Tracy markers API for CPU profiling
+
 # In Progress
+* [Physics demo](https://github.com/michal-z/zig-gamedev/tree/main/samples/bullet_physics_test)
+* [C API for Bullet physics library (cbullet)](https://github.com/michal-z/zig-gamedev/blob/main/external/src/cbullet.h)
 
 # Scheduled
+* XAudio2 API bindings and demo application (DSP + visualization)
+* style transfer demo using DirectML
+* DirectX 12 Video API bindings and demo application (decoding and playback h.264 video stream)  
 
 # Unscheduled
+* first, complete mini game
