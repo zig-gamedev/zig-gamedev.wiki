@@ -17,8 +17,8 @@
 * ~~Tracy markers API for CPU profiling~~
 
 # In Progress
-* [Physics demo](https://github.com/michal-z/zig-gamedev/tree/main/samples/bullet_physics_test)
-* [C API for Bullet physics library (cbullet)](https://github.com/michal-z/zig-gamedev/blob/main/external/src/cbullet.h)
+* [Physics demo](https://github.com/michal-z/zig-gamedev/tree/main/samples/bullet_physics_test) (rigid body dynamics, constraints, ray casts)
+* [C API for Bullet physics library (cbullet)](https://github.com/michal-z/zig-gamedev/blob/main/external/src/cbullet.h) as a standalone library that can be used for any project
 
 # Scheduled
 * XAudio2 API bindings and demo application (DSP + visualization)
