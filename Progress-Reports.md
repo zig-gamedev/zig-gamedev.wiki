@@ -5,4 +5,7 @@
 * 4 libraries (dx12 helper, vectormath, PIX markers API with no dependencies, [Tracy Profiler](https://github.com/wolfpld/tracy) markers API)
 
 ## July, August, September 2021
-* Working on the project in private repo.
+* Working on the project in private repo
+* API bindings for D3D12, DirectML, Direct2D, DirectWrite, WASAPI
+* Building framework and demo applications
+* 366 commits
