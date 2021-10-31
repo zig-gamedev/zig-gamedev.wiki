@@ -1,4 +1,4 @@
-# Progress Report - October 2021
+# October 2021
 * 205 commits (571 in total)
 * first public release
 * 8 sample applications (pbr, raytracing, audio playback, DirectML convolution, vector graphics and more)
