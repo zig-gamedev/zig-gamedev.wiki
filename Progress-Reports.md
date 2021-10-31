@@ -1,4 +1,4 @@
-# October 2021
+## October 2021
 * 205 commits (571 in total)
 * First public release ([zig-gamedev-bin-v0.1.0.7z](https://github.com/michal-z/zig-gamedev/releases/download/v0.1.0/zig-gamedev-bin-v0.1.0.7z))
 * 8 sample applications (pbr, raytracing, low-level audio playback using WASAPI, DirectML convolution, vector graphics and more)
