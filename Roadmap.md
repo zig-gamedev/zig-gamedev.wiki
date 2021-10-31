@@ -18,7 +18,7 @@
 
 # In Progress
 * [Physics demo](https://github.com/michal-z/zig-gamedev/tree/main/samples/bullet_physics_test) (rigid body dynamics, constraints, ray casts, educational physics experiments)
-* [C API for Bullet physics library (cbullet)](https://github.com/michal-z/zig-gamedev/blob/main/external/src/cbullet.h) as a standalone library that can be used by any project
+* [C API for Bullet physics](https://github.com/michal-z/zig-gamedev/blob/main/external/src/cbullet.h) as a standalone library that can be used by any project
 
 # Scheduled
 * XAudio2 API bindings and demo application (DSP + visualization)
