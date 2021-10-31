@@ -22,8 +22,8 @@
 
 # Scheduled
 * XAudio2 API bindings and demo application (DSP + visualization)
-* style transfer demo using DirectML
-* DirectX 12 Video API bindings and demo application (decoding and playback h.264 video stream)  
+* Style transfer demo using DirectML
+* DirectX 12 Video API bindings and demo application (decoding and playback h.264 video streams)
 
 # Unscheduled
-* first, complete mini-game
+* First, complete mini-game
