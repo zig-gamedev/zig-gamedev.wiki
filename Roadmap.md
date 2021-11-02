@@ -24,7 +24,7 @@
 * XAudio2 API bindings and demo application (DSP + visualization)
 * Style transfer demo using DirectML
 * DirectX 12 Video API bindings and demo application (decoding and playback h.264 video streams)
-* Extend Tracy Profile markers API (callstacks)
+* Extend Tracy Profiler markers API (callstacks)
 
 # Unscheduled
 * First, complete mini-game (in planning)
