@@ -25,7 +25,7 @@
 * Style transfer demo using DirectML
 * DirectX 12 Video API bindings and demo application (decoding and playback of h.264 video streams)
 * Extend Tracy Profiler markers API (callstacks)
-* DirectX 12 Mesh Shader demo
+* DirectX 12 Mesh Shader demo (large procedural scene)
 
 # Unscheduled
 * First, complete mini-game (in planning)
