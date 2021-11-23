@@ -26,6 +26,7 @@
 * Style transfer demo using DirectML
 * DirectX 12 Video API bindings and demo application (decoding and playback of h.264 video streams)
 * Extend Tracy Profiler markers API (callstacks)
+* Graphics framework improvements (handling window resizes and fullscreen mode)
 
 
 # Unscheduled
