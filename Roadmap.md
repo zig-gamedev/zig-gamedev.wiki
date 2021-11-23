@@ -1,3 +1,16 @@
+# In Progress
+* XAudio2 API bindings and demo application (DSP + visualization)
+* DirectX 12 Mesh Shader demo (large procedural scene)
+
+# Scheduled
+* Style transfer demo using DirectML
+* DirectX 12 Video API bindings and demo application (decoding and playback of h.264 video streams)
+* Extend Tracy Profiler markers API (callstacks)
+* Graphics framework improvements (handling window resizes and fullscreen mode)
+
+# In Planning
+* First, complete mini-game
+
 # Completed
 
 #### Sample Applications
@@ -17,18 +30,3 @@
 * ~~PIX markers API for GPU profiling~~
 * ~~Tracy markers API for CPU profiling~~
 * ~~[C API for Bullet physics](https://github.com/michal-z/zig-gamedev/blob/main/external/src/cbullet.h) as a standalone library that can be used by any project~~
-
-# In Progress
-* XAudio2 API bindings and demo application (DSP + visualization)
-* DirectX 12 Mesh Shader demo (large procedural scene)
-
-# Scheduled
-* Style transfer demo using DirectML
-* DirectX 12 Video API bindings and demo application (decoding and playback of h.264 video streams)
-* Extend Tracy Profiler markers API (callstacks)
-* Graphics framework improvements (handling window resizes and fullscreen mode)
-
-
-# Unscheduled
-* First, complete mini-game (in planning)
-* More sample applications and libraries (in planning)
