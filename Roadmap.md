@@ -12,7 +12,6 @@
 * First, complete mini-game
 
 # Completed
-
 #### Sample Applications
 * [simple raytracer](https://github.com/michal-z/zig-gamedev/tree/main/samples/simple_raytracer)
 * [physically based rendering](https://github.com/michal-z/zig-gamedev/tree/main/samples/physically_based_rendering)
