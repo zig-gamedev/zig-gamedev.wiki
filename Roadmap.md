@@ -1,17 +1,17 @@
-# In Progress
+## In Progress
 * XAudio2 API bindings and demo application (DSP + visualization)
 * DirectX 12 Mesh Shader demo (large procedural scene)
 
-# Scheduled
+## Scheduled
 * Style transfer demo using DirectML
 * DirectX 12 Video API bindings and demo application (decoding and playback of h.264 video streams)
 * Extend Tracy Profiler markers API (callstacks)
 * Graphics framework improvements (handling window resizes and fullscreen mode)
 
-# In Planning
+## In Planning
 * First, complete mini-game
 
-# Completed
+## Completed
 #### Sample Applications
 * [simple raytracer](https://github.com/michal-z/zig-gamedev/tree/main/samples/simple_raytracer)
 * [physically based rendering](https://github.com/michal-z/zig-gamedev/tree/main/samples/physically_based_rendering)
