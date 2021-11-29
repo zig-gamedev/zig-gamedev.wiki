@@ -3,7 +3,7 @@
 * Implemented [cbullet](https://github.com/michal-z/zig-gamedev/#cbullet-lib) - C API for Bullet Physics SDK
 * Implemented [physics demo](https://github.com/michal-z/zig-gamedev/tree/main/samples/bullet_physics_test)
 * Added XAudio2 API bindings
-* Graphics framework will now select GPU with highest performance during initialization (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
+* Graphics framework will now select highest performance GPU during initialization (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
 * zig-gamedev v0.2.0 with above changes has been released - source code and prebuilt binaries are [here](https://github.com/michal-z/zig-gamedev/releases)
 
 ## October 2021
