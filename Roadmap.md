@@ -10,7 +10,7 @@
 * Graphics framework improvements (handling window resizes and fullscreen mode)
 
 ## In Planning
-* First, complete mini-game
+* First complete mini-game
 
 ## Completed
 #### Sample Applications
