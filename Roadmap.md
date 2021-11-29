@@ -2,7 +2,6 @@
 * XAudio2 demo application (DSP + visualization)
 * Simple Mesh Shader test
 
-
 ## Scheduled
 * Larger Mesh Shader demo that renders a lot of geometry and looks nice
 * Style transfer demo using DirectML
