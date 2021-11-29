@@ -4,7 +4,7 @@
 * Implemented [physics demo](https://github.com/michal-z/zig-gamedev/tree/main/samples/bullet_physics_test)
 * Added XAudio2 API bindings
 * Graphics framework will now select GPU with highest performance during initialization (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
-* zig-gamedev v0.2.0 with above has been released - source code and prebuilt binaries are [here](https://github.com/michal-z/zig-gamedev/releases)
+* zig-gamedev v0.2.0 with above changes has been released - source code and prebuilt binaries are [here](https://github.com/michal-z/zig-gamedev/releases)
 
 ## October 2021
 * 205 commits (571 in total)
