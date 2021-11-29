@@ -1,5 +1,6 @@
 ## In Progress
-* XAudio2 API bindings and demo application (DSP + visualization)
+* XAudio2 demo application (DSP + visualization)
+* Simple Mesh Shader test
 * DirectX 12 Mesh Shader demo (large procedural scene)
 
 ## Scheduled
