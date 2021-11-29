@@ -1,17 +1,17 @@
 ## In Progress
-* *[demo]* XAudio2 demo application (DSP + visualization)
-* *[demo]* Simple Mesh Shader test
+* ***[demo]*** XAudio2 demo application (DSP + visualization)
+* ***[demo]*** Simple Mesh Shader test
 
 ## Scheduled
-* *[demo]* Larger Mesh Shader demo that renders a lot of geometry and looks nice
-* *[demo]* Style transfer demo using DirectML
-* *[demo]* DirectX 12 Video API bindings and demo application (decoding and playback of h.264 video streams)
-* *[tracy lib]* Extend Tracy Profiler markers API (callstacks)
-* *[graphics lib]* Handle window resizes and fullscreen mode
-* *[cbullet lib]* Add some missing functionality (convex sweep test, more functions for some constraint types)
+* ***[demo]*** Larger Mesh Shader demo that renders a lot of geometry and looks nice
+* ***[demo]*** Style transfer demo using DirectML
+* ***[demo]*** DirectX 12 Video API bindings and demo application (decoding and playback of h.264 video streams)
+* ***[tracy lib]*** Extend Tracy Profiler markers API (callstacks)
+* ***[graphics lib]*** Handle window resizes and fullscreen mode
+* ***[cbullet lib]*** Add some missing functionality (convex sweep test, more functions for some constraint types)
 
 ## In Planning
-* *[game]* First complete mini-game
+* ***[game]*** First complete mini-game
 
 ---
 
