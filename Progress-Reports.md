@@ -1,6 +1,6 @@
 ## November 2021
 * 171 commits (773 in total)
-* zig-gamedev v0.2.0 has been released ([zig-gamedev-bin-v0.2.0.7z](https://github.com/michal-z/zig-gamedev/releases/download/v0.2.0/zig-gamedev-bin-v0.2.0.7z))
+* zig-gamedev v0.2.0 has been released - source code and prebuilt binaries are [here](https://github.com/michal-z/zig-gamedev/releases)
 * Implemented [cbullet](https://github.com/michal-z/zig-gamedev/#cbullet-lib) - C API for Bullet Physics SDK
 * Implemented [physics demo](https://github.com/michal-z/zig-gamedev/tree/main/samples/bullet_physics_test)
 * Added XAudio2 API bindings
