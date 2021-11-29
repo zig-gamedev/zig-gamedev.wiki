@@ -4,7 +4,7 @@
 * Implemented cbullet - C API for Bullet Physics SDK
 * Implemented physics demo
 * Added XAudio2 API bindings
-* Graphics framework will now select GPU with highest performance during initialization (contributed by Giuseppe Modarelli)
+* Graphics framework will now select GPU with highest performance during initialization (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
 
 ## October 2021
 * 205 commits (571 in total)
