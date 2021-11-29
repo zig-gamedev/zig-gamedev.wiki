@@ -1,9 +1,10 @@
 ## In Progress
 * XAudio2 demo application (DSP + visualization)
 * Simple Mesh Shader test
-* Larger Mesh Shader demo that renders a lot of geometry and looks nice
+
 
 ## Scheduled
+* Larger Mesh Shader demo that renders a lot of geometry and looks nice
 * Style transfer demo using DirectML
 * DirectX 12 Video API bindings and demo application (decoding and playback of h.264 video streams)
 * Extend Tracy Profiler markers API (callstacks)
