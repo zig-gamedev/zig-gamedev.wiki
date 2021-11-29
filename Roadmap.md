@@ -1,7 +1,7 @@
 ## In Progress
 * XAudio2 demo application (DSP + visualization)
 * Simple Mesh Shader test
-* DirectX 12 Mesh Shader demo (large procedural scene)
+* Larger Mesh Shader demo that renders a lot of geometry and looks nice
 
 ## Scheduled
 * Style transfer demo using DirectML
