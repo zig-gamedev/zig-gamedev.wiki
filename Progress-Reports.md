@@ -1,3 +1,11 @@
+## November 2021
+* 171 commits (773 in total)
+* zig-gamedev v0.2.0 has been released ([zig-gamedev-bin-v0.2.0.7z](https://github.com/michal-z/zig-gamedev/releases/download/v0.2.0/zig-gamedev-bin-v0.2.0.7z))
+* Implemented cbullet - C API for Bullet Physics SDK
+* Implemented physics demo
+* Added XAudio2 API bindings
+* Graphics framework will now select GPU with highest performance during initialization (contributed by Giuseppe Modarelli)
+
 ## October 2021
 * 205 commits (571 in total)
 * First public release ([zig-gamedev-bin-v0.1.0.7z](https://github.com/michal-z/zig-gamedev/releases/download/v0.1.0/zig-gamedev-bin-v0.1.0.7z))
