@@ -1,6 +1,5 @@
 ## In Progress
 * ***[demo]*** XAudio2 demo application (DSP + visualization)
-* ***[demo]*** Simple Mesh Shader test
 
 ## Scheduled
 * ***[demo]*** Larger Mesh Shader demo that renders a lot of geometry and looks nice
@@ -17,6 +16,7 @@
 
 ## Completed
 #### Sample Applications
+* [mesh shader test](https://github.com/michal-z/zig-gamedev/tree/main/samples/mesh_shader_test)
 * [simple raytracer](https://github.com/michal-z/zig-gamedev/tree/main/samples/simple_raytracer)
 * [physically based rendering](https://github.com/michal-z/zig-gamedev/tree/main/samples/physically_based_rendering)
 * [DirectML convolution test](https://github.com/michal-z/zig-gamedev/tree/main/samples/directml_convolution_test)
