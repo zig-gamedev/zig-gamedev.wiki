@@ -1,5 +1,5 @@
 ## December 2021
-Implemented [mesh shader test](https://github.com/michal-z/zig-gamedev/tree/main/samples/mesh_shader_test)
+* Implemented [mesh shader test](https://github.com/michal-z/zig-gamedev/tree/main/samples/mesh_shader_test)
 
 ## November 2021
 * 171 commits (773 in total)
