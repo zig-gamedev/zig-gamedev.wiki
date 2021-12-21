@@ -1,5 +1,6 @@
 ## December 2021
 * Implemented [mesh shader test](https://github.com/michal-z/zig-gamedev/tree/main/samples/mesh_shader_test)
+* Added [audio lib](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/audio.zig) with support for playing audio streams and sound effects (can decode most audio formats *.mp3, *.flac, *.ogg, *.wav and more)
 
 ## November 2021
 * 171 commits (773 in total)
