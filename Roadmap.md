@@ -1,5 +1,6 @@
 ## In Progress
 * ***[demo]*** XAudio2 demo application (DSP + visualization)
+* ***[zmath lib]*** High-performance, SIMD math library for game developers (fully cross-platform and standalone)
 
 ## Scheduled
 * ***[demo]*** Larger Mesh Shader demo that renders a lot of geometry and looks nice
