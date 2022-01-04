@@ -32,20 +32,20 @@ and compile with ```zig build -mcpu x86_64 -O ReleaseFast``` we get:
 addps xmm0, xmm2
 addps xmm1, xmm3
 ```
-So, we have extended our vector width from 4 to 8 and our code still works and is very efficient. Target architecture does not natively support vector width 8 so compiler generated 2 x SIMDx4 code.
+So, we have extended our vector width from 4 to 8 and our code is still very efficient. Target architecture does not natively support vector width 8 so compiler generated 2 x SIMDx4 code.
 
 When we compile above code with ```zig build -mcpu x86_64+avx -O ReleaseFast``` we get:
 ```asm
 vaddps ymm0, ymm0, ymm1
 ```
 
-AVX extension adds native support for vector width 8 and compiler takes advantage of this fact. Of course Zig supports all fundamental operators, not only '+'.
+AVX extension adds native support for vector width 8 and compiler takes advantage of this fact generating only single instruction. Of course Zig supports all fundamental operators, not only '+'.
 
 Above concepts are very powerful because they allow us to write generic SIMD code that will compile to multiple vector widths and multiple CPU architectures.
 
 ## zmath
 
-zmath library builds on top of Zig provided features and adds higher level functionality useful for game developers. Few fundamental types are provided ```F32x4```, ```F32x8```, ```Boolx4``` and ```Boolx8```. List of all provided functions can be found [here](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig). I have investigated assembly code for each function and when compiler generated version wasn't efficient I have provided faster inline assembly for x86_64 architecture (other architectures will use generic a bit slower path).
+zmath library builds on top of Zig provided features and adds higher level functionality useful for game developers. Few fundamental types are provided ```F32x4```, ```F32x8```, ```Boolx4``` and ```Boolx8```. List of all provided functions can be found [here](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig). I have investigated assembly code for each function and when compiler generated version wasn't efficient I have provided faster inline assembly for x86_64 architecture.
 
 Functions are divided into several classes:
 1. Initialization functions
