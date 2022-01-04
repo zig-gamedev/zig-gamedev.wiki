@@ -1,6 +1,6 @@
 ## Introduction
 
-[Zig programming language](https://ziglang.org/) does not support operator overloading instead it provides [builtin Vector types](https://ziglang.org/documentation/master/#Vectors). 
+[Zig programming language](https://ziglang.org/) does not support operator overloading, instead, it provides [built in Vector types](https://ziglang.org/documentation/master/#Vectors).
 
 ```zig
 const F32x4 = @Vector(4, f32);
@@ -45,7 +45,7 @@ Above concepts are very powerful because they allow us to write generic SIMD cod
 
 ## Overview
 
-zmath library builds on top of Zig provided features and adds higher level functionality useful for game developers. Few fundamental types are provided ```F32x4```, ```F32x8```, ```Boolx4``` and ```Boolx8```. List of all provided functions can be found [here](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig). I have investigated assembly code for each function and when compiler generated version wasn't efficient I have provided faster inline assembly for x86_64 architecture.
+**zmath** library builds on top of Zig provided features and adds higher level functionality useful for game developers. Few fundamental types are provided ```F32x4```, ```F32x8```, ```Boolx4``` and ```Boolx8```. List of all provided functions can be found [here](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig). I have investigated assembly code for each function and when compiler generated version wasn't efficient I have provided faster inline assembly for x86_64 architecture.
 
 Functions are divided into several classes:
 
@@ -91,7 +91,7 @@ Comparison functions, for example, ```isLess3``` compare 3 components of two vec
 
 ## Summary
 
-The goal of the **zmath** library is to provide efficient and easy to use math functions. Thanks to Zig builtin Vector types we can write readable and efficient code that uses SIMD capabilities of target architecture. Note that library is in very early stage of development. Higher level types like matrices and quaternions will be added in future versions.
+The goal of the **zmath** library is to provide efficient and easy to use math functions. Thanks to Zig builtin Vector types we can write readable and efficient code that uses SIMD capabilities of target architecture. Note that library is in very early stage of development. Higher level types like matrices and quaternions will be added in the future versions.
 
 Example code:
 ```zig
