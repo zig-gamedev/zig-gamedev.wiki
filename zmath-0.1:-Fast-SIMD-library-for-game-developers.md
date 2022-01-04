@@ -42,3 +42,7 @@ vaddps ymm0, ymm0, ymm1
 AVX extension adds native support for vector width 8 and compiler takes advantage of this fact. Of course Zig supports all fundamental operators not only '+'.
 
 Above concepts are very powerful because they allow us to write generic SIMD code that will compile to multiple vector widths and multiple CPU architectures.
+
+## zmath
+
+zmath library builds on top of Zig provided features and adds higher level functionality useful for game developers. Two fundamental types are provided F32x4 and F32x8. List of all provided functions can be found [here](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig). 
