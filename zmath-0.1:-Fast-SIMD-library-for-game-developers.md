@@ -48,7 +48,8 @@ Above concepts are very powerful because they allow us to write generic SIMD cod
 zmath library builds on top of Zig provided features and adds higher level functionality useful for game developers. Few fundamental types are provided ```F32x4```, ```F32x8```, ```Boolx4``` and ```Boolx8```. List of all provided functions can be found [here](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig). I have investigated assembly code for each function and when compiler generated version wasn't efficient I have provided faster inline assembly for x86_64 architecture.
 
 Functions are divided into several classes:
-1. Initialization functions
+
+**1. Initialization functions**
 ```zig
 const zm = @import("zmath.zig");
 
@@ -67,7 +68,7 @@ zm.storeF32x4(mem[0..], vv4, 3); // store 3 components
 zm.storeF32x8(mem[0..], vv8, 8); // store 8 components
 ```
 
-2. Functions that work on all vector components
+**2. Functions that work on all vector components**
 
 Each function from this class can work with either ```F32x4``` or ```F32x8``` type.
 
@@ -82,6 +83,6 @@ When compiled with ```zig build -O ReleaseFast -mcpu x86_64``` we get efficient 
 
 Comparison functions from this class, for example, ```isNearEqual``` always return BoolxN vector and perform comparisons per component.
 
-3. Functions that work on N components of F32x4 type
+**3. Functions that work on N components of F32x4 type**
 
 Those functions treat F32x4 type as 2D, 3D or 4D vector. 
