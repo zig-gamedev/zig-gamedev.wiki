@@ -87,4 +87,4 @@ Comparison functions from this class, for example, ```isNearEqual``` always retu
 
 Those functions treat F32x4 type as 2D, 3D or 4D vector. Number in the function name suffix tells us how many components are used. For example, ```dot2``` performs dot product operation treating vectors as 2D. ```cross3``` function uses x, y, z components to perform cross product operation.
 
-Comparison functions, for example, ```isLess3``` compare 3 components and returns single boolean value (```true``` is returned when all 3 components are less).
+Comparison functions, for example, ```isLess3``` compare 3 components of two vectors and return single boolean value (```true``` is returned when all 3 components are less).
