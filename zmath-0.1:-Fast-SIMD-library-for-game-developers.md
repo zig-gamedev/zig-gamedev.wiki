@@ -1,12 +1,42 @@
 ## Introduction
 
-[Zig programming language](https://ziglang.org/) does not support operator overloading instead it provides [builtin Vector types](https://ziglang.org/documentation/master/#Vectors).
+[Zig programming language](https://ziglang.org/) does not support operator overloading instead it provides [builtin Vector types](https://ziglang.org/documentation/master/#Vectors). 
 
 ```zig
-const F32x4 = @Vector(4, f32);
 const F32x4 = @Vector(4, f32);
 
 const v0 = F32x4{ 1.0, 2.0, 3.0, 4.0 };
 const v1 = F32x4{ 1.0, 2.0, 3.0, 4.0 };
+
 const v = v0 + v1;
 ```
+
+When compiled to x86_64 with ```zig build -mcpu x86_64 -O ReleaseFast``` above code will map to single SIMD instruction:
+```asm
+addps xmm0, xmm1
+```
+
+This is very nice because we get fast SIMD code without using CPU architecture specific intrinsics. Furthermore, when we extend our code to:
+
+```zig
+const F32x8 = @Vector(8, f32);
+
+const v0 = F32x8{ 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0 };
+const v1 = F32x8{ 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0 };
+
+const v = v0 + v1;
+```
+
+and compile with ```zig build -mcpu x86_64 -O ReleaseFast``` we get:
+```asm
+addps xmm0, xmm2
+addps xmm1, xmm3
+```
+So, we have extended our vector width from 4 to 8 and our code still works and is very efficient. Target architecture does not natively support vector width 8 so compiler generated 2 x SIMDx4 code.
+
+When we compile above code with ```zig build -mcpu x86_64+avx -O ReleaseFast``` we get:
+```asm
+vaddps ymm0, ymm0, ymm1
+```
+
+AVX extension adds native support for vector width 8 and compiler takes advantage of this fact.
