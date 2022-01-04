@@ -39,4 +39,6 @@ When we compile above code with ```zig build -mcpu x86_64+avx -O ReleaseFast``` 
 vaddps ymm0, ymm0, ymm1
 ```
 
-AVX extension adds native support for vector width 8 and compiler takes advantage of this fact.
+AVX extension adds native support for vector width 8 and compiler takes advantage of this fact. Of course Zig supports all fundamental operators not only '+'.
+
+Above concepts are very powerful because they allow us to write generic SIMD code that will compile to multiple vector widths and multiple CPU architectures.
