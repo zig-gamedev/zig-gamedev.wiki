@@ -79,3 +79,9 @@ const v8 = zm.sin(zm.f32x8(1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0));
 ```
 
 When compiled with ```zig build -O ReleaseFast -mcpu x86_64``` we get efficient SIMDx4 assembly for the first invocation and 2 x SIMDx4 assembly for the second invocation. When we compile for AVX capable CPUs we get SIMDx4 code for the first invocation and SIMDx8 for the second one.
+
+Comparison functions from this class, for example, ```isNearEqual``` always return BoolxN vector and perform comparisons per component.
+
+3. Functions that work on N components of F32x4 type
+
+Those functions treat F32x4 type as 2D, 3D or 4D vector. 
