@@ -45,7 +45,7 @@ Above concepts are very powerful because they allow us to write generic SIMD cod
 
 ## zmath
 
-zmath library builds on top of Zig provided features and adds higher level functionality useful for game developers. Few fundamental types are provided ```F32x4```, ```F32x8```, ```Boolx4``` and ```Boolx8```. List of all provided functions can be found [here](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig).
+zmath library builds on top of Zig provided features and adds higher level functionality useful for game developers. Few fundamental types are provided ```F32x4```, ```F32x8```, ```Boolx4``` and ```Boolx8```. List of all provided functions can be found [here](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig). i have opt
 
 Functions are divided into several classes:
 1. Initialization functions
@@ -78,3 +78,4 @@ const v4 = zm.sin(zm.f32x4(1.0, 2.0, 3.0, 4.0));
 const v8 = zm.sin(zm.f32x8(1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0));
 ```
 
+When compiled with ```zig build -O ReleaseFast -mcpu x86_64``` we get efficient SIMDx4 assembly for the first invocation and 2 x SIMDx4 assembly for the second invocation.
