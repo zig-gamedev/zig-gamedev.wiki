@@ -16,7 +16,7 @@ When compiled to x86_64 with ```zig build -mcpu x86_64 -O ReleaseFast``` above c
 addps xmm0, xmm1
 ```
 
-This is very nice because we get fast SIMD code without using CPU architecture specific intrinsics. Furthermore, when we extend our code to:
+This is very nice because we get fast SIMD code without using CPU specific intrinsics. Furthermore, when we extend our code to:
 
 ```zig
 const F32x8 = @Vector(8, f32);
