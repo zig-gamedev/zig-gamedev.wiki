@@ -78,4 +78,4 @@ const v4 = zm.sin(zm.f32x4(1.0, 2.0, 3.0, 4.0));
 const v8 = zm.sin(zm.f32x8(1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0));
 ```
 
-When compiled with ```zig build -O ReleaseFast -mcpu x86_64``` we get efficient SIMDx4 assembly for the first invocation and 2 x SIMDx4 assembly for the second invocation.
+When compiled with ```zig build -O ReleaseFast -mcpu x86_64``` we get efficient SIMDx4 assembly for the first invocation and 2 x SIMDx4 assembly for the second invocation. When we compile for AVX capable CPUs we get SIMDx4 code for the first invocation and SIMDx8 for the second one.
