@@ -43,7 +43,7 @@ AVX extension adds native support for vector width 8 and compiler takes advantag
 
 Above concepts are very powerful because they allow us to write generic SIMD code that will compile to multiple vector widths and multiple CPU architectures.
 
-## zmath
+## Overview
 
 zmath library builds on top of Zig provided features and adds higher level functionality useful for game developers. Few fundamental types are provided ```F32x4```, ```F32x8```, ```Boolx4``` and ```Boolx8```. List of all provided functions can be found [here](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig). I have investigated assembly code for each function and when compiler generated version wasn't efficient I have provided faster inline assembly for x86_64 architecture.
 
@@ -88,3 +88,5 @@ Comparison functions from this class, for example, ```isNearEqual``` always retu
 Those functions treat F32x4 type as 2D, 3D or 4D vector. Number in the function name suffix tells us how many components are used. For example, ```dot2``` performs dot product operation treating vectors as 2D. ```cross3``` function uses x, y, z components to perform cross product operation.
 
 Comparison functions, for example, ```isLess3``` compare 3 components of two vectors and return single boolean value (```true``` is returned when all 3 components are less).
+
+## Goals
