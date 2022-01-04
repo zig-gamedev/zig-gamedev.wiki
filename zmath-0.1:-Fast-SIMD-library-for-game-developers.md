@@ -57,4 +57,12 @@ const v8 = zm.f32x8(1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0);
 
 const v = v4 * v4;
 const b = v > v4; // b is a Boolx4 vector
+
+const vv4 = zm.loadF32x4(mem[5..], 3); // load 3 components from memory, fourth component will be set to 0
+const vv8 = zm.loadF32x8(mem[10..], 2); // load 2 components from memory and put them into F32x8, all other components are set to 0
+
+// process data...
+
+zm.storeF32x4(mem[0..], vv4, 3); // store 3 components
+zm.storeF32x8(mem[0..], vv8, 8); // store 8 components
 ```
