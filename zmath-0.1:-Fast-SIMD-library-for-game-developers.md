@@ -70,3 +70,11 @@ zm.storeF32x8(mem[0..], vv8, 8); // store 8 components
 2. Functions that work on all vector components
 
 Each function from this class can work with either ```F32x4``` or ```F32x8``` type.
+
+```zig
+const zm = @import("zmath.zig");
+
+const v4 = zm.sin(zm.f32x4(1.0, 2.0, 3.0, 4.0));
+const v8 = zm.sin(zm.f32x8(1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0));
+```
+
