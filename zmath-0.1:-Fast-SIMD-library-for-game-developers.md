@@ -89,10 +89,11 @@ Those functions treat F32x4 type as 2D, 3D or 4D vector. Number in the function 
 
 Comparison functions, for example, ```isLess3``` compare 3 components of two vectors and return single boolean value (```true``` is returned when all 3 components are less).
 
-## Goal
+## Summary
 
-The goal of the **zmath** library is to provide efficient and easy to use math functions. Thanks to Zig builtin Vector types we can write readable and efficient code that uses SIMD capabilities of target architecture. Note, that 
+The goal of the **zmath** library is to provide efficient and easy to use math functions. Thanks to Zig builtin Vector types we can write readable and efficient code that uses SIMD capabilities of target architecture. Note that library is in very early stage of development. Higher level types like matrices and quaternions will be added in future versions.
 
+Example code:
 ```zig
 const zm = @import("zmath.zig");
 
