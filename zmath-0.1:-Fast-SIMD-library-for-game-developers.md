@@ -91,7 +91,7 @@ Comparison functions, for example, ```isLess3``` compare 3 components of two vec
 
 ## Summary
 
-The goal of the **zmath** library is to provide efficient and easy to use math functions. Thanks to Zig builtin Vector types we can write readable and efficient code that uses SIMD capabilities of target architecture. Note that library is in very early stage of development. Higher level types like matrices and quaternions will be added in the future versions.
+The goal of the **zmath** library is to provide efficient and easy to use math functions. Thanks to Zig built in Vector types we can write readable and efficient code that uses SIMD capabilities of target architecture. Note that, the library is in very early stage of development. Higher level types like matrices and quaternions will be added in the future versions.
 
 Example code:
 ```zig
