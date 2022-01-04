@@ -89,4 +89,16 @@ Those functions treat F32x4 type as 2D, 3D or 4D vector. Number in the function 
 
 Comparison functions, for example, ```isLess3``` compare 3 components of two vectors and return single boolean value (```true``` is returned when all 3 components are less).
 
-## Goals
+## Goal
+
+The goal of the **zmath** library is to provide efficient and easy to use math functions. Thanks to Zig builtin Vector types we can write readable and efficient code that uses SIMD capabilities of target architecture. Note, that 
+
+```zig
+const zm = @import("zmath.zig");
+
+// Compute distance from line defined by two points (`line_pt0`, `line_pt1`) to point (`pt`)
+const pt_vec = pt - line_pt0;
+const line_vec = line_pt1 - line_pt0;
+const scale = zm.dot3(pt_vec, line_vec) / zm.lengthSq3(line_vec);
+const distance = zm.length3(pt_vec - line_vec * scale);
+```
