@@ -1,5 +1,5 @@
 ## January 2022
-* zmath v0.2 is ready
+* [zmath v0.2](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig) is ready
   * Much improved API
   * Support for many common matrix operations
   * Support for many common quaternion operations
