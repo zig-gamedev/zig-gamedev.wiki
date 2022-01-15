@@ -5,7 +5,7 @@
   * Support for many common quaternion operations
   * More, fast, SIMD trigonometry functions (atan, atan2, asin, acos)
   * Support for vector width 16 (4 x SIMDx4, 2 x SIMDx8, SIMDx16)
-* intro sample applications for people wanting to learn how to use the framework
+* [intro](https://github.com/michal-z/zig-gamedev/tree/main/samples/intro) sample applications for people wanting to learn how to use the framework
 
 ## December 2021
 * 154 commits (943 in total)
