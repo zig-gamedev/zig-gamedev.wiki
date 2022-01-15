@@ -3,7 +3,7 @@
   * Much improved API
   * Support for many common matrix operations
   * Support for many common quaternion operations
-  * More fast trigonometry functions (atan, atan2, asin, acos)
+  * More, fast, SIMD trigonometry functions (atan, atan2, asin, acos)
   * Support for vector width 16 (4 x SIMDx4, 2 x SIMDx8, SIMDx16)
 * intro sample applications for people wanting to learn how to use the framework
 
