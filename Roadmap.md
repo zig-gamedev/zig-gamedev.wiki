@@ -1,5 +1,5 @@
 ## In Progress
-* ***[demo]*** XAudio2 demo application (DSP + visualization)
+* ***[demo]*** XAudio2 [demo](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments) application (DSP + visualization)
 * ***[intro]*** [Intro applications](https://github.com/michal-z/zig-gamedev/tree/main/samples/intro) focused on education
 
 ## Scheduled
