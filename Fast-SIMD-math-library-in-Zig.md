@@ -1,3 +1,5 @@
+[zmath lib 0.2](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig) is available!
+
 ## Introduction
 
 [Zig programming language](https://ziglang.org/) does not support operator overloading, instead, it provides [builtin Vector types](https://ziglang.org/documentation/master/#Vectors).
