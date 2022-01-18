@@ -292,16 +292,16 @@ When compiled with `zig build -Dcpu=x86_64 -Drelease-fast=true` we get efficient
 
 `pub const Vec = F32x4;`
 
-Those functions treat F32x4 type as 2D, 3D or 4D vector. Number in the function name suffix tells us how many components are used. For example, `dot2` performs dot product operation treating vectors as 2D. `cross3` function uses x, y, z components to perform cross product operation.
+Those functions treat F32x4 type as 2D, 3D or 4D vector. Number in the function name suffix tells us how many components are used. For example, `dot2` performs dot product operation treating vectors as 2D, `cross3` function uses x, y, z components to perform cross product operation and so on.
 
 Vector arithmetic is expressed naturally, for example:
 ```zig
 const vr0 = v0 + v1 - v2;
 const scalar: f32 = 2.0;
 const vr1 = v0 + zm.f32x4s(scalar) * zm.f32x4(1.0, 2.0, 3.0, 4.0);
-const vr2 = zm.dot3(v0, v1) + v3;
+const vr2 = zm.dot3(v0, v1) / v3;
 ```
-Vector comparison is accomplished with builtin math operators and zmath.all() and zmath.any() functions.
+Vector comparison is accomplished with builtin operators and zmath.all(), zmath.any() functions.
 
 ```zig
 if (zm.all(v0 > v1, 3)) { // if all first 3 components
@@ -336,10 +336,10 @@ const delta_time = zm.f32x4s(demo.frame_stats.delta_time);
 
 const transform = zm.mul(
     zm.rotationX(demo.camera.pitch),
-    zm.rotationY(demo.camera.yaw)
+    zm.rotationY(demo.camera.yaw),
 );
 var forward = zm.normalize3(
-    zm.mul(zm.f32x4(0.0, 0.0, 1.0, 0.0), transform)
+    zm.mul(zm.f32x4(0.0, 0.0, 1.0, 0.0), transform),
 );
 
 zm.store(demo.camera.forward[0..], forward, 3);
@@ -347,7 +347,7 @@ zm.store(demo.camera.forward[0..], forward, 3);
 const right = speed * delta_time * zm.normalize3(
     zm.cross3(
         zm.f32x4(0.0, 1.0, 0.0, 0.0),
-        forward
+        forward,
     )
 );
 forward = speed * delta_time * forward;
