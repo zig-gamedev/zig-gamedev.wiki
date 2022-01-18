@@ -73,7 +73,7 @@ zm.store(mem[32..], vv8, 8); // store 8 components
 zm.store(mem[64..], vv16, 0); // store all vector components (16 in this case) 
 ```
 
-**2. Functions that work on all vector components**
+**2. Functions that work on all vector components (F32xN = F32x4 or F32x8 or F32x16)**
 
 Each function from this class can work with ```F32x4```, ```F32x8``` and ```F32x16``` types.
 
@@ -85,8 +85,14 @@ const v8 = zm.sin(zm.f32x8(1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0));
 const v16 = zm.sin(zm.f32x16s(math.pi * 0.25));
 ```
 
-When compiled with ```zig build -Dcpu=x86_64 -Drelease-fast=true``` we get efficient SIMDx4 assembly for the first invocation, 2 x SIMDx4 assembly for the second invocation and 4 x SIMDx4 for the third one. When we compile for AVX capable CPUs we get SIMDx4 code for the first invocation, SIMDx8 for the second one and 2 x SIMDx8 for the third one.
+When compiled with ```zig build -Dcpu=x86_64 -Drelease-fast=true``` we get efficient SIMDx4 assembly for the first invocation, 2 x SIMDx4 assembly for the second invocation and 4 x SIMDx4 for the third one. When we compile for AVX capable CPUs we get SIMDx4 code for the first invocation, SIMDx8 for the second one and 2 x SIMDx8 for the last one.
 
-**3. Functions that work on N components of F32x4 type**
+**3. 2D, 3D, 4D vector functions**
 
 Those functions treat F32x4 type as 2D, 3D or 4D vector. Number in the function name suffix tells us how many components are used. For example, ```dot2``` performs dot product operation treating vectors as 2D. ```cross3``` function uses x, y, z components to perform cross product operation.
+
+**4. Matrix functions**
+
+**5. Quaternion functions**
+
+**X. Misc functions**
