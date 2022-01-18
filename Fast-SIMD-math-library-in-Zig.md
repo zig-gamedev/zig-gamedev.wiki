@@ -45,7 +45,7 @@ Above concepts are very powerful because they allow us to write generic SIMD cod
 
 ## Example
 
-![](https://github.com/michal-z/zig-gamedev/blob/main/samples/intro/screenshots/sin_simdx8.png)
+![image](https://github.com/michal-z/zig-gamedev/blob/main/samples/intro/screenshots/sin_simdx8.png)
 
 ## Overview
 
