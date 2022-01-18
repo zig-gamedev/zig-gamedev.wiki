@@ -79,8 +79,6 @@ zm.store(mem[64..], vv16, 0); // store all vector components (16 in this case)
 
 **2. Functions that work on all vector components (F32xN = F32x4 or F32x8 or F32x16)**
 
-Each function from this class can work with ```F32x4```, ```F32x8``` and ```F32x16``` types.
-
 ```zig
 const zm = @import("zmath.zig");
 
