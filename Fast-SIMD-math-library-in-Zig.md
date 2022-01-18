@@ -271,13 +271,7 @@ pub fn round(v: anytype) @TypeOf(v) {
                 : [ret] "={ymm1}" (-> F32x8),
                 : [v] "{ymm1}" (ymm1),
             );
-            return @shuffle(
-                f32, ymm0, ymm1,
-                [16]i32{
-                    0, 1, 2, 3, 4, 5, 6, 7,
-                    -1, -2, -3, -4, -5, -6, -7, -8
-                }
-            );
+            return @shuffle(f32, ymm0, ymm1, [16]i32{ 0, 1, 2, 3, 4, 5, 6, 7, -1, -2, -3, -4, -5, -6, -7, -8 });
         }
     } else {
         const sign = andInt(v, splatNegativeZero(T));
