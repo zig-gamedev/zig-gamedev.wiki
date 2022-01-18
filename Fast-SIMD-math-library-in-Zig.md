@@ -63,7 +63,14 @@ fn processData(data: []f32, num_elements: u32) void {
 }
 ```
 
+In this case 2 x SIMDx8 code achieves 0.98 uOps/cycle. SIMDx8 code achieves only 0.32 uOps/cycle. This is because 2 x SIMDx8 code generates more independent uOps per iteration and HW resources are better utilized - more uOps are executed in parallel.
+
 ```asm
+;
+; SimdType = F32x8
+; SIMDx8 code (-Dcpu=x86_64+avx+fma)
+; 0.32 uOps/cycle according to llvm-mca
+;
 vmovap      ymm1, ymm0
 vmulps      ymm0, ymm0, ymmword ptr [rip + .LCPI0_0]
 vroundps    ymm0, ymm0, 0
@@ -87,6 +94,11 @@ ret
 ```
 
 ```asm
+;
+; SimdType = F32x16
+; 2 x SIMDx8 code (-Dcpu=x86_64+avx+fma)
+; 0.98 uOps/cycle according to llvm-mca
+;
 vmovaps     ymm2, ymm1
 vmovaps     ymm3, ymm0
 vmovaps     ymm0, ymmword ptr [rip + .LCPI0_0]
