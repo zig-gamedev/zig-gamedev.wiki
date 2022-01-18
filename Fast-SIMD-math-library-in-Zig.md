@@ -45,6 +45,8 @@ Above concepts are very powerful because they allow us to write generic SIMD cod
 
 ## Example
 
+Consider code below. It computes sin() over large array using zmath lib. When you work with vector width 8 - compiler generates SIMDx8 code. When you increase vector width to 16 - compiler generates 2 x SIMDx8 code.
+
 ```zig
 const zm = @import("zmath.zig");
 
