@@ -70,6 +70,7 @@ In this case 2 x SIMDx8 code achieves 0.98 uOps/cycle. SIMDx8 code achieves only
 ```asm
 ;
 ; SimdType = F32x8
+; zmath.sin(v: SimdType)
 ; SIMDx8 code (-Dcpu=x86_64+avx+fma)
 ; 0.32 uOps/cycle according to llvm-mca
 ;
@@ -98,6 +99,7 @@ ret
 ```asm
 ;
 ; SimdType = F32x16
+; zmath.sin(v: SimdType)
 ; 2 x SIMDx8 code (-Dcpu=x86_64+avx+fma)
 ; 0.98 uOps/cycle according to llvm-mca
 ;
