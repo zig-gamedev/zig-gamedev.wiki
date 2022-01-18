@@ -51,11 +51,12 @@ const zm = @import("zmath.zig");
 const SimdType = zm.F32x16;
 // const SimdType = zm.F32x8;
 
-const num_elements = 16 * 1024 * 1024;
-
-fn processData() void {
+fn processData(data: []f32, num_elements: u32) void {
     var i: u32 = 0;
     while (i < num_elements) : (i += zm.veclen(SimdType)) {
+        var v = zm.load(data[i..], SimdType, 0);
+        v = zm.sin(v);
+        zm.store(data[i..], v, 0);
     }
 }
 ```
