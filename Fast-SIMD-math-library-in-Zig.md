@@ -46,26 +46,26 @@ Above concepts are very powerful because they allow us to write generic SIMD cod
 ## Example
 
 ```asm
-        vmovap          ymm1, ymm0
-        vmulps          ymm0, ymm0, ymmword ptr [rip + .LCPI0_0]
-        vroundps        ymm0, ymm0, 0
-        vmulps          ymm0, ymm0, ymmword ptr [rip + .LCPI0_1]
-        vaddps          ymm0, ymm1, ymm0
-        vandps          ymm1, ymm0, ymmword ptr [rip + .LCPI0_2]
-        vorps           ymm1, ymm1, ymmword ptr [rip + .LCPI0_3]
-        vandps          ymm2, ymm0, ymmword ptr [rip + .LCPI0_4]
-        vsubps          ymm1, ymm1, ymm0
-        vcmpleps        ymm2, ymm2, ymmword ptr [rip + .LCPI0_5]
-        vblendvps       ymm0, ymm1, ymm0, ymm2
-        vmulps          ymm1, ymm0, ymm0
-        vmovaps         ymm2, ymmword ptr [rip + .LCPI0_6]
-        vfmadd213ps     ymm2, ymm1, ymmword ptr [rip + .LCPI0_7]
-        vfmadd213ps     ymm2, ymm1, ymmword ptr [rip + .LCPI0_8]
-        vfmadd213ps     ymm2, ymm1, ymmword ptr [rip + .LCPI0_9]
-        vfmadd213ps     ymm2, ymm1, ymmword ptr [rip + .LCPI0_10]
-        vfmadd213ps     ymm2, ymm1, ymmword ptr [rip + .LCPI0_11]
-        vmulps          ymm0, ymm0, ymm2
-        ret
+vmovap      ymm1, ymm0
+vmulps      ymm0, ymm0, ymmword ptr [rip + .LCPI0_0]
+vroundps    ymm0, ymm0, 0
+vmulps      ymm0, ymm0, ymmword ptr [rip + .LCPI0_1]
+vaddps      ymm0, ymm1, ymm0
+vandps      ymm1, ymm0, ymmword ptr [rip + .LCPI0_2]
+vorps       ymm1, ymm1, ymmword ptr [rip + .LCPI0_3]
+vandps      ymm2, ymm0, ymmword ptr [rip + .LCPI0_4]
+vsubps      ymm1, ymm1, ymm0
+vcmpleps    ymm2, ymm2, ymmword ptr [rip + .LCPI0_5]
+vblendvps   ymm0, ymm1, ymm0, ymm2
+vmulps      ymm1, ymm0, ymm0
+vmovaps     ymm2, ymmword ptr [rip + .LCPI0_6]
+vfmadd213ps ymm2, ymm1, ymmword ptr [rip + .LCPI0_7]
+vfmadd213ps ymm2, ymm1, ymmword ptr [rip + .LCPI0_8]
+vfmadd213ps ymm2, ymm1, ymmword ptr [rip + .LCPI0_9]
+vfmadd213ps ymm2, ymm1, ymmword ptr [rip + .LCPI0_10]
+vfmadd213ps ymm2, ymm1, ymmword ptr [rip + .LCPI0_11]
+vmulps      ymm0, ymm0, ymm2
+ret
 ```
 
 ## Overview
