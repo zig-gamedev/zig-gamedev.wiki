@@ -75,36 +75,18 @@ zm.store(mem[64..], vv16, 0); // store all vector components (16 in this case)
 
 **2. Functions that work on all vector components**
 
-Each function from this class can work with either ```F32x4``` or ```F32x8``` type.
+Each function from this class can work with ```F32x4```, ```F32x8``` and ```F32x16``` types.
 
 ```zig
 const zm = @import("zmath.zig");
 
 const v4 = zm.sin(zm.f32x4(1.0, 2.0, 3.0, 4.0));
 const v8 = zm.sin(zm.f32x8(1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0));
+const v16 = zm.sin(zm.f32x16s(math.pi * 0.25));
 ```
 
-When compiled with ```zig build -O ReleaseFast -mcpu x86_64``` we get efficient SIMDx4 assembly for the first invocation and 2 x SIMDx4 assembly for the second invocation. When we compile for AVX capable CPUs we get SIMDx4 code for the first invocation and SIMDx8 for the second one.
-
-Comparison functions from this class, for example, ```isNearEqual``` always return BoolxN vector and perform comparisons per component.
+When compiled with ```zig build -Dcpu=x86_64 -Drelease-fast=true``` we get efficient SIMDx4 assembly for the first invocation, 2 x SIMDx4 assembly for the second invocation and 4 x SIMDx4 for the third one. When we compile for AVX capable CPUs we get SIMDx4 code for the first invocation, SIMDx8 for the second one and 2 x SIMDx8 for the third one.
 
 **3. Functions that work on N components of F32x4 type**
 
 Those functions treat F32x4 type as 2D, 3D or 4D vector. Number in the function name suffix tells us how many components are used. For example, ```dot2``` performs dot product operation treating vectors as 2D. ```cross3``` function uses x, y, z components to perform cross product operation.
-
-Comparison functions, for example, ```isLess3``` compare 3 components of two vectors and return single boolean value (```true``` is returned when all 3 components are less).
-
-## Summary
-
-The goal of the **zmath** library is to provide efficient and easy to use math functions. Thanks to Zig built in Vector types we can write readable and efficient code that uses SIMD capabilities of target architecture. Note that, the library is in very early stage of development. Higher level types like matrices and quaternions will be added in the future versions.
-
-Example code:
-```zig
-const zm = @import("zmath.zig");
-
-// Compute distance from line defined by two points (`line_pt0`, `line_pt1`) to point (`pt`)
-const pt_vec = pt - line_pt0;
-const line_vec = line_pt1 - line_pt0;
-const scale = zm.dot3(pt_vec, line_vec) / zm.lengthSq3(line_vec);
-const distance = zm.length3(pt_vec - line_vec * scale);
-```
