@@ -45,7 +45,7 @@ Above concepts are very powerful because they allow us to write generic SIMD cod
 
 ## Overview
 
-**zmath** library builds on top of Zig provided features and adds higher level functionality useful for game developers. Few fundamental types are provided ```F32x4```, ```F32x8```, ```Boolx4``` and ```Boolx8```. List of all provided functions can be found [here](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig). I have investigated assembly code for each function and when compiler generated version wasn't efficient I have provided faster inline assembly for x86_64 architecture.
+**zmath** library builds on top of Zig provided features and adds higher level functionality useful for game developers. Few fundamental types are provided ```F32x4```, ```F32x8```, ```F32x16```, ```Boolx4```, ```Boolx8``` and ```Boolx16```. List of all provided functions can be found [here](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig). I have investigated assembly code for each function and when compiler generated version wasn't efficient I have provided faster inline assembly for x86_64 architecture.
 
 Functions are divided into several classes:
 
@@ -59,13 +59,18 @@ const v8 = zm.f32x8(1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0);
 const v = v4 * v4;
 const b = v > v4; // b is a Boolx4 vector
 
-const vv4 = zm.loadF32x4(mem[5..], 3); // load 3 components from memory, fourth component will be set to 0
-const vv8 = zm.loadF32x8(mem[10..], 2); // load 2 components from memory and put them into F32x8
+var vv4 = zm.load(mem[0..], F32x4, 3); // load 3 components from memory, fourth component will be set to 0
+var vv8 = zm.load(mem[32..], F32x8, 2); // load 2 components from memory and put them into F32x8
+var vv16 = zm.load(mem[64..], F32x16, 7); // load 7 components from memory and put them into F32x16
 
 // process data...
+vv4 = zm.sin(vv4);
+vv8 = zm.saturate(vv8);
+vv16 = zm.cos(vv16);
 
-zm.storeF32x4(mem[0..], vv4, 3); // store 3 components
-zm.storeF32x8(mem[0..], vv8, 8); // store 8 components
+zm.store(mem[0..], vv4, 3); // store 3 components
+zm.store(mem[32..], vv8, 8); // store 8 components
+zm.store(mem[64..], vv16, 0); // store all vector components (16 in this case) 
 ```
 
 **2. Functions that work on all vector components**
