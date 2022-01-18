@@ -27,7 +27,7 @@ const v1 = F32x8{ 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0 };
 const v = v0 + v1;
 ```
 
-and compile with ```zig build -mcpu x86_64 -O ReleaseFast``` we get:
+and compile with ```zig build -Dcpu=x86_64 -Drelease-fast=true``` we get:
 ```asm
 addps xmm0, xmm2
 addps xmm1, xmm3
