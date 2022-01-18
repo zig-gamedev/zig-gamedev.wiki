@@ -11,7 +11,7 @@ const v1 = F32x4{ 1.0, 2.0, 3.0, 4.0 };
 const v = v0 + v1;
 ```
 
-When compiled to x86_64 with ```zig build -mcpu x86_64 -O ReleaseFast``` above code will map to single SIMD instruction:
+When compiled to x86_64 with ```zig build -Dcpu=x86_64 -Drelease-fast=true``` above code will map to single SIMD instruction:
 ```asm
 addps xmm0, xmm1
 ```
@@ -34,7 +34,7 @@ addps xmm1, xmm3
 ```
 So, we have extended our vector width from 4 to 8 and our code is still very efficient. Target architecture does not natively support vector width 8 so compiler generated 2 x SIMDx4 code.
 
-When we compile above code with ```zig build -mcpu x86_64+avx -O ReleaseFast``` we get:
+When we compile above code with ```zig build -Dcpu=x86_64+avx -Drelease-fast=true``` we get:
 ```asm
 vaddps ymm0, ymm0, ymm1
 ```
