@@ -1,6 +1,6 @@
 ## Introduction
 
-[Zig programming language](https://ziglang.org/) does not support operator overloading, instead, it provides [built in Vector types](https://ziglang.org/documentation/master/#Vectors).
+[Zig programming language](https://ziglang.org/) does not support operator overloading, instead, it provides [builtin Vector types](https://ziglang.org/documentation/master/#Vectors).
 
 ```zig
 const F32x4 = @Vector(4, f32);
