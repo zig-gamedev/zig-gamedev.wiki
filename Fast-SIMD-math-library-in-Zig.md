@@ -320,8 +320,8 @@ if (zm.any(v0 > v1, 3)) { // if any of the first 3 components
 All typical matrix operations are available. There are several overloads of zmath.mul() function:
 ```zig
 const zm = @import("zmath.zig");
-zm.mul(zm.Vec, zm.Mat) // Vec treated as row vector
-zm.mul(zm.Mat, zm.Vec) // Vec treated as column vector
+zm.mul(zm.Vec, zm.Mat) // Vec treated as a row vector
+zm.mul(zm.Mat, zm.Vec) // Vec treated as a column vector
 zm.mul(f32, zm.Mat)
 zm.mul(zm.Mat, f32)
 zm.mul(zm.Quat, zm.Quat)
