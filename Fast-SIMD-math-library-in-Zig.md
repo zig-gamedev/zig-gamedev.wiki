@@ -156,6 +156,8 @@ Notice how easy it is to change the vector width - you only need to change the `
 
 ## Example 2 - zmath.mul(Mat, Mat)
 
+4x4 matrix multiplication is very common in 3D game development. zmath has very simple and efficient implementation:
+
 ```zig
 var result: Mat = undefined;
 comptime var row: u32 = 0;
@@ -233,6 +235,62 @@ vmulps       xmm0, xmm4, xmm0
 vaddps       xmm0, xmm2, xmm0
 vaddps       xmm0, xmm1, xmm0
 ```
+
+## Example 3 - zmath.round()
+
+`round()` is very useful operation - zmath.sin() uses it to perform input value reduction into [-pi; pi) range. zmath uses inline assembly on x86_64 to make it as fast as possible. As you can see below, x86_64 SSE and ARM NEON paths are implemented as generic Zig code ('else' block). x86_64 AVX+ paths are optimized and map to a single instruction.
+
+```zig
+pub fn round(v: anytype) @TypeOf(v) {
+    const T = @TypeOf(v);
+    if (cpu_arch == .x86_64 and has_avx) {
+        if (T == F32x4) {
+            return asm ("vroundps $0, %%xmm0, %%xmm0"
+                : [ret] "={xmm0}" (-> T),
+                : [v] "{xmm0}" (v),
+            );
+        } else if (T == F32x8) {
+            return asm ("vroundps $0, %%ymm0, %%ymm0"
+                : [ret] "={ymm0}" (-> T),
+                : [v] "{ymm0}" (v),
+            );
+        } else if (T == F32x16 and has_avx512f) {
+            return asm ("vrndscaleps $0, %%zmm0, %%zmm0"
+                : [ret] "={zmm0}" (-> T),
+                : [v] "{zmm0}" (v),
+            );
+        } else if (T == F32x16 and !has_avx512f) {
+            const arr: [16]f32 = v;
+            var ymm0 = @as(F32x8, arr[0..8].*);
+            var ymm1 = @as(F32x8, arr[8..16].*);
+            ymm0 = asm ("vroundps $0, %%ymm0, %%ymm0"
+                : [ret] "={ymm0}" (-> F32x8),
+                : [v] "{ymm0}" (ymm0),
+            );
+            ymm1 = asm ("vroundps $0, %%ymm1, %%ymm1"
+                : [ret] "={ymm1}" (-> F32x8),
+                : [v] "{ymm1}" (ymm1),
+            );
+            return @shuffle(
+                f32, ymm0, ymm1,
+                [16]i32{
+                    0, 1, 2, 3, 4, 5, 6, 7,
+                    -1, -2, -3, -4, -5, -6, -7, -8
+                }
+            );
+        }
+    } else {
+        const sign = andInt(v, splatNegativeZero(T));
+        const magic = orInt(splatNoFraction(T), sign);
+        var r1 = v + magic;
+        r1 = r1 - magic;
+        const r2 = abs(v);
+        const mask = r2 <= splatNoFraction(T);
+        return select(mask, r1, v);
+    }
+}
+```
+
 ## Library overview
 
 **zmath** library builds on top of Zig provided features and adds higher level functionality useful for game developers. Few fundamental types are provided `F32x4`, `F32x8`, `F32x16`, `Boolx4`, `Boolx8` and `Boolx16`. List of all provided functions can be found [here](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig). I have investigated assembly code for each function and when compiler generated version wasn't efficient I have provided faster inline assembly for x86_64 architecture.
