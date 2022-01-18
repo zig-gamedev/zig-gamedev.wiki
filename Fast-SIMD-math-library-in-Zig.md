@@ -2,7 +2,7 @@ January 2022: [zmath lib 0.2](https://github.com/michal-z/zig-gamedev/blob/main/
 
 ## Introduction
 
-[Zig programming language](https://ziglang.org/) does not support operator overloading, instead, it provides [builtin Vector types](https://ziglang.org/documentation/master/#Vectors).
+[Zig programming language](https://ziglang.org/) does not support operator overloading - instead, it provides [builtin Vector types](https://ziglang.org/documentation/master/#Vectors).
 
 ```zig
 const F32x4 = @Vector(4, f32);
@@ -18,7 +18,7 @@ When compiled to x86_64 with `zig build -Dcpu=x86_64 -Drelease-fast=true` above 
 addps xmm0, xmm1
 ```
 
-This is very nice because we get fast SIMD code without using CPU specific intrinsics. Furthermore, when we extend our code to:
+This is very nice because we get fast SIMD code without using CPU specific intrinsics - when compiled for ARM architecture we would get single NEON instruction. Furthermore, when we extend our code to:
 
 ```zig
 const F32x8 = @Vector(8, f32);
@@ -45,7 +45,7 @@ AVX extension adds native support for vector width 8 and compiler takes advantag
 
 Above concepts are very powerful because they allow us to write generic SIMD code that will compile to multiple vector widths and multiple CPU architectures.
 
-## Example
+## Example 1 - zmath.sin()
 
 Consider code below. It computes sin() over large array using zmath lib. When you work with vector width 8 - compiler generates SIMDx8 code. When you increase vector width to 16 - compiler generates 2 x SIMDx8 code.
 
@@ -93,7 +93,6 @@ vfmadd213ps ymm2, ymm1, ymmword ptr [rip + .LCPI0_9]
 vfmadd213ps ymm2, ymm1, ymmword ptr [rip + .LCPI0_10]
 vfmadd213ps ymm2, ymm1, ymmword ptr [rip + .LCPI0_11]
 vmulps      ymm0, ymm0, ymm2
-ret
 ```
 
 ```asm
@@ -152,12 +151,89 @@ vfmadd213ps ymm6, ymm3, ymm4
 vfmadd213ps ymm5, ymm2, ymm4
 vmulps      ymm0, ymm0, ymm5
 vmulps      ymm1, ymm1, ymm6
-ret
 ```
+Notice how easy it is to change the vector width - you only need to change the `SimdType` constant - rest of the code stays unchanged. This is great because we can experiment with different vector widths for a given algorithm and choose the fastest one.
 
-Notice how easy it is to change the vector width - you only need to change the `SimdType` constant - rest of the code stays unchanged.
+## Example 2 - zmath.mul(Mat, Mat)
 
-## Overview
+```zig
+var result: Mat = undefined;
+comptime var row: u32 = 0;
+inline while (row < 4) : (row += 1) {
+
+var vx = @shuffle(f32, m0[row], undefined, [4]i32{ 0, 0, 0, 0 });
+var vy = @shuffle(f32, m0[row], undefined, [4]i32{ 1, 1, 1, 1 });
+var vz = @shuffle(f32, m0[row], undefined, [4]i32{ 2, 2, 2, 2 });
+var vw = @shuffle(f32, m0[row], undefined, [4]i32{ 3, 3, 3, 3 });
+
+vx = vx * m1[0];
+vy = vy * m1[1];
+vz = vz * m1[2];
+vw = vw * m1[3];
+vx = vx + vz;
+vy = vy + vw;
+vx = vx + vy;
+result[row] = vx;
+}
+```
+When compiled with: `zig build -Dcpu=x86_64+avx+fma -Drelease-fast=true` we get fast assembly shown below. Theoretical characteristic (llvm-mca) of this code on Zen2 is:
+
+Dispatch Width: 4
+uOps Per Cycle: **3.30**
+IPC: **3.30**
+Block RThroughput: 12.3
+
+```asm
+vmovups      xmm1, xmmword ptr [rdx]
+vmovups      xmm2, xmmword ptr [rdx + 16]
+vmovups      xmm3, xmmword ptr [rdx + 32]
+vmovups      xmm0, xmmword ptr [rdx + 48]
+vbroadcastss xmm4, dword ptr [rsi]
+vbroadcastss xmm5, dword ptr [rsi + 4]
+vbroadcastss xmm6, dword ptr [rsi + 8]
+vbroadcastss xmm7, dword ptr [rsi + 12]
+vmulps       xmm4, xmm4, xmm1
+vmulps       xmm5, xmm5, xmm2
+vmulps       xmm6, xmm6, xmm3
+vaddps       xmm4, xmm4, xmm6
+vmulps       xmm6, xmm7, xmm0
+vaddps       xmm5, xmm5, xmm6
+vaddps       xmm8, xmm4, xmm5
+vbroadcastss xmm5, dword ptr [rsi + 16]
+vbroadcastss xmm6, dword ptr [rsi + 20]
+vbroadcastss xmm7, dword ptr [rsi + 24]
+vbroadcastss xmm4, dword ptr [rsi + 28]
+vmulps       xmm5, xmm5, xmm1
+vmulps       xmm6, xmm6, xmm2
+vmulps       xmm7, xmm7, xmm3
+vaddps       xmm5, xmm5, xmm7
+vmulps       xmm4, xmm4, xmm0
+vaddps       xmm4, xmm6, xmm4
+vaddps       xmm9, xmm5, xmm4
+vbroadcastss xmm5, dword ptr [rsi + 32]
+vbroadcastss xmm6, dword ptr [rsi + 36]
+vbroadcastss xmm7, dword ptr [rsi + 40]
+vbroadcastss xmm4, dword ptr [rsi + 44]
+vmulps       xmm5, xmm5, xmm1
+vmulps       xmm6, xmm6, xmm2
+vmulps       xmm7, xmm7, xmm3
+vaddps       xmm5, xmm5, xmm7
+vmulps       xmm4, xmm4, xmm0
+vaddps       xmm4, xmm6, xmm4
+vaddps       xmm10, xmm5, xmm4
+vbroadcastss xmm5, dword ptr [rsi + 48]
+vbroadcastss xmm6, dword ptr [rsi + 52]
+vbroadcastss xmm7, dword ptr [rsi + 56]
+vbroadcastss xmm4, dword ptr [rsi + 60]
+vmulps       xmm1, xmm5, xmm1
+vmulps       xmm2, xmm6, xmm2
+vmulps       xmm3, xmm7, xmm3
+vaddps       xmm1, xmm1, xmm3
+vmulps       xmm0, xmm4, xmm0
+vaddps       xmm0, xmm2, xmm0
+vaddps       xmm0, xmm1, xmm0
+```
+## Library overview
 
 **zmath** library builds on top of Zig provided features and adds higher level functionality useful for game developers. Few fundamental types are provided `F32x4`, `F32x8`, `F32x16`, `Boolx4`, `Boolx8` and `Boolx16`. List of all provided functions can be found [here](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig). I have investigated assembly code for each function and when compiler generated version wasn't efficient I have provided faster inline assembly for x86_64 architecture.
 
@@ -218,11 +294,41 @@ When compiled with `zig build -Dcpu=x86_64 -Drelease-fast=true` we get efficient
 
 Those functions treat F32x4 type as 2D, 3D or 4D vector. Number in the function name suffix tells us how many components are used. For example, `dot2` performs dot product operation treating vectors as 2D. `cross3` function uses x, y, z components to perform cross product operation.
 
+Vector arithmetic is expressed naturally, for example:
+```zig
+const vr0 = v0 + v1 - v2;
+const scalar: f32 = 2.0;
+const vr1 = v0 + zm.f32x4s(scalar) * zm.f32x4(1.0, 2.0, 3.0, 4.0);
+const vr2 = zm.dot3(v0, v1) + v3;
+```
+Vector comparison is accomplished with builtin math operators and zmath.all() and zmath.any() functions.
+
+```zig
+if (zm.all(v0 > v1, 3)) { // if all first 3 components
+    // do something
+}
+
+if (zm.any(v0 > v1, 3)) { // if any of the first 3 components
+    // do something
+}
+```
+
 ### Matrix functions
 
 `pub const Mat = [4]F32x4;`
 
-All typical matrix operations are available. Some examples:
+All typical matrix operations are available. There are several overloads of zmath.mul() function:
+```zig
+const zm = @import("zmath.zig");
+zm.mul(zm.Vec, zm.Mat) // Vec treated as row vector
+zm.mul(zm.Mat, zm.Vec) // Vec treated as column vector
+zm.mul(f32, zm.Mat)
+zm.mul(zm.Mat, f32)
+zm.mul(zm.Quat, zm.Quat)
+zm.mul(zm.Vec, f32)
+zm.mul(f32, zm.Vec)
+```
+Some examples:
 
 ```zig
 const speed = zm.f32x4s(10.0);
@@ -262,3 +368,6 @@ const q = zm.slerp(q0, q1, 0.5);
 
 const m = zm.quatToMat(q);
 ```
+## Summary
+
+Thanks for reading! If you liked it please visit: [zig-gamedev project](https://github.com/michal-z/zig-gamedev) - recently I have released several 'intro applications' which show step by step how to use **zmath lib** and **graphics lib** - you can find them [here](https://github.com/michal-z/zig-gamedev/tree/main/samples/intro).
