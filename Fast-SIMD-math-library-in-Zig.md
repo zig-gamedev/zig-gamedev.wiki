@@ -13,7 +13,7 @@ const v1 = F32x4{ 1.0, 2.0, 3.0, 4.0 };
 const v = v0 + v1;
 ```
 
-When compiled to x86_64 with ```zig build -Dcpu=x86_64 -Drelease-fast=true``` above code will map to single SIMD instruction:
+When compiled to x86_64 with `zig build -Dcpu=x86_64 -Drelease-fast=true` above code will map to a single SIMD instruction:
 ```asm
 addps xmm0, xmm1
 ```
@@ -29,14 +29,14 @@ const v1 = F32x8{ 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0 };
 const v = v0 + v1;
 ```
 
-and compile with ```zig build -Dcpu=x86_64 -Drelease-fast=true``` we get:
+and compile with `zig build -Dcpu=x86_64 -Drelease-fast=true` we get:
 ```asm
 addps xmm0, xmm2
 addps xmm1, xmm3
 ```
 So, we have extended our vector width from 4 to 8 and our code is still very efficient. Target architecture does not natively support vector width 8 so compiler generated 2 x SIMDx4 code.
 
-When we compile above code with ```zig build -Dcpu=x86_64+avx -Drelease-fast=true``` we get:
+When we compile above code with `zig build -Dcpu=x86_64+avx -Drelease-fast=true` we get:
 ```asm
 vaddps ymm0, ymm0, ymm1
 ```
@@ -153,11 +153,11 @@ vmulps      ymm1, ymm1, ymm6
 ret
 ```
 
-Notice how easy it is to change the vector width - you only need to change the ```SimdType``` constant - rest of the code stays unchanged.
+Notice how easy it is to change the vector width - you only need to change the `SimdType` constant - rest of the code stays unchanged.
 
 ## Overview
 
-**zmath** library builds on top of Zig provided features and adds higher level functionality useful for game developers. Few fundamental types are provided ```F32x4```, ```F32x8```, ```F32x16```, ```Boolx4```, ```Boolx8``` and ```Boolx16```. List of all provided functions can be found [here](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig). I have investigated assembly code for each function and when compiler generated version wasn't efficient I have provided faster inline assembly for x86_64 architecture.
+**zmath** library builds on top of Zig provided features and adds higher level functionality useful for game developers. Few fundamental types are provided `F32x4`, `F32x8`, `F32x16`, `Boolx4`, `Boolx8` and `Boolx16`. List of all provided functions can be found [here](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig). I have investigated assembly code for each function and when compiler generated version wasn't efficient I have provided faster inline assembly for x86_64 architecture.
 
 Functions are divided into several classes:
 
@@ -167,7 +167,9 @@ const zm = @import("zmath.zig");
 
 const v4 = zm.f32x4(1.0, 2.0, 3.0, 4.0);
 const v8 = zm.f32x8(1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0);
-const v16 = zm.f32x16s(math.pi * 0.25); // set all components to a single value
+
+// set all components to a single value
+const v16 = zm.f32x16s(math.pi * 0.25);
 
 const v = v4 * v4;
 const b = v > v4; // b is a Boolx4 vector
@@ -175,9 +177,14 @@ if (zm.all(b, 0)) { // if all components are 'true'
   // do something
 }
 
-var vv4 = zm.load(mem[0..], F32x4, 3); // load 3 components from memory, fourth component will be set to 0
-var vv8 = zm.load(mem[32..], F32x8, 2); // load 2 components from memory and put them into F32x8
-var vv16 = zm.load(mem[64..], F32x16, 7); // load 7 components from memory and put them into F32x16
+// load 3 components from memory, 4th component will be set to 0
+var vv4 = zm.load(mem[0..], F32x4, 3);
+
+// load 2 components from memory and put them into F32x8
+var vv8 = zm.load(mem[32..], F32x8, 2);
+
+// load 7 components from memory and put them into F32x16
+var vv16 = zm.load(mem[64..], F32x16, 7); 
 
 // process data...
 vv4 = zm.sin(vv4);
@@ -186,10 +193,12 @@ vv16 = zm.cos(vv16);
 
 zm.store(mem[0..], vv4, 3); // store 3 components
 zm.store(mem[32..], vv8, 8); // store 8 components
-zm.store(mem[64..], vv16, 0); // store all vector components (16 in this case) 
+
+// store all vector components (16 in this case)
+zm.store(mem[64..], vv16, 0);
 ```
 
-### Functions that work on all vector components (F32xN = F32x4 or F32x8 or F32x16)
+### Functions that work on all vector components
 
 ```zig
 const zm = @import("zmath.zig");
@@ -199,17 +208,17 @@ const v8 = zm.sin(zm.f32x8(1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0));
 const v16 = zm.sin(zm.f32x16s(math.pi * 0.25));
 ```
 
-When compiled with ```zig build -Dcpu=x86_64 -Drelease-fast=true``` we get efficient SIMDx4 assembly for the first invocation, 2 x SIMDx4 assembly for the second invocation and 4 x SIMDx4 for the third one. When we compile for AVX capable CPUs we get SIMDx4 code for the first invocation, SIMDx8 for the second one and 2 x SIMDx8 for the last one.
+When compiled with `zig build -Dcpu=x86_64 -Drelease-fast=true` we get efficient SIMDx4 assembly for the first invocation, 2 x SIMDx4 assembly for the second invocation and 4 x SIMDx4 for the third one. When we compile for AVX capable CPUs we get SIMDx4 code for the first invocation, SIMDx8 for the second one and 2 x SIMDx8 for the last one.
 
 ### 2D, 3D, 4D vector functions
 
-```pub const Vec = F32x4;```
+`pub const Vec = F32x4;`
 
-Those functions treat F32x4 type as 2D, 3D or 4D vector. Number in the function name suffix tells us how many components are used. For example, ```dot2``` performs dot product operation treating vectors as 2D. ```cross3``` function uses x, y, z components to perform cross product operation.
+Those functions treat F32x4 type as 2D, 3D or 4D vector. Number in the function name suffix tells us how many components are used. For example, `dot2` performs dot product operation treating vectors as 2D. `cross3` function uses x, y, z components to perform cross product operation.
 
 ### Matrix functions
 
-```pub const Mat = [4]F32x4;```
+`pub const Mat = [4]F32x4;`
 
 All typical matrix operations are available. Some examples:
 
@@ -227,13 +236,18 @@ var forward = zm.normalize3(
 
 zm.store(demo.camera.forward[0..], forward, 3);
 
-const right = speed * delta_time * zm.normalize3(zm.cross3(zm.f32x4(0.0, 1.0, 0.0, 0.0), forward));
+const right = speed * delta_time * zm.normalize3(
+    zm.cross3(
+        zm.f32x4(0.0, 1.0, 0.0, 0.0),
+        forward
+    )
+);
 forward = speed * delta_time * forward;
 ```
 
 ### Quaternion functions
 
-```pub const Quat = F32x4;```
+`pub const Quat = F32x4;`
 
 All typical quaternion operations are available. Some examples:
 
