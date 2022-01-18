@@ -55,6 +55,7 @@ const zm = @import("zmath.zig");
 
 const v4 = zm.f32x4(1.0, 2.0, 3.0, 4.0);
 const v8 = zm.f32x8(1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0);
+const v16 = zm.f32x16s(math.pi * 0.25); // set all components to single value
 
 const v = v4 * v4;
 const b = v > v4; // b is a Boolx4 vector
