@@ -55,10 +55,13 @@ const zm = @import("zmath.zig");
 
 const v4 = zm.f32x4(1.0, 2.0, 3.0, 4.0);
 const v8 = zm.f32x8(1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0);
-const v16 = zm.f32x16s(math.pi * 0.25); // set all components to single value
+const v16 = zm.f32x16s(math.pi * 0.25); // set all components to a single value
 
 const v = v4 * v4;
 const b = v > v4; // b is a Boolx4 vector
+if (zm.all(b, 0)) { // if all components are 'true'
+  // do something
+}
 
 var vv4 = zm.load(mem[0..], F32x4, 3); // load 3 components from memory, fourth component will be set to 0
 var vv8 = zm.load(mem[32..], F32x8, 2); // load 2 components from memory and put them into F32x8
