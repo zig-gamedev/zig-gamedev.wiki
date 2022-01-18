@@ -68,6 +68,59 @@ vmulps      ymm0, ymm0, ymm2
 ret
 ```
 
+```asm
+vmovaps     ymm2, ymm1
+vmovaps     ymm3, ymm0
+vmovaps     ymm0, ymmword ptr [rip + .LCPI0_0]
+vmulps      ymm1, ymm1, ymm0
+vmulps      ymm0, ymm3, ymm0
+vroundps    ymm0, ymm0, 0
+vroundps    ymm1, ymm1, 0
+vmovaps     ymm4, ymmword ptr [rip + .LCPI0_1]
+vmulps      ymm0, ymm0, ymm4
+vmulps      ymm1, ymm1, ymm4
+vaddps      ymm1, ymm2, ymm1
+vaddps      ymm0, ymm3, ymm0
+vmovaps     ymm2, ymmword ptr [rip + .LCPI0_2]
+vandps      ymm3, ymm0, ymm2
+vandps      ymm2, ymm1, ymm2
+vmovaps     ymm4, ymmword ptr [rip + .LCPI0_3]
+vorps       ymm2, ymm2, ymm4
+vorps       ymm3, ymm3, ymm4
+vmovaps     ymm4, ymmword ptr [rip + .LCPI0_4]
+vandps      ymm5, ymm1, ymm4
+vandps      ymm4, ymm0, ymm4
+vsubps      ymm3, ymm3, ymm0
+vsubps      ymm2, ymm2, ymm1
+vmovaps     ymm6, ymmword ptr [rip + .LCPI0_5]
+vcmpleps    ymm4, ymm4, ymm6
+vcmpleps    ymm5, ymm5, ymm6
+vblendvps   ymm1, ymm2, ymm1, ymm5
+vblendvps   ymm0, ymm3, ymm0, ymm4
+vmulps      ymm2, ymm0, ymm0
+vmulps      ymm3, ymm1, ymm1
+vmovaps     ymm4, ymmword ptr [rip + .LCPI0_6]
+vmovaps     ymm5, ymmword ptr [rip + .LCPI0_7]
+vmovaps     ymm6, ymm5
+vfmadd213ps ymm6, ymm3, ymm4
+vfmadd213ps ymm5, ymm2, ymm4
+vmovaps     ymm4, ymmword ptr [rip + .LCPI0_8]
+vfmadd213ps ymm5, ymm2, ymm4
+vfmadd213ps ymm6, ymm3, ymm4
+vmovaps     ymm4, ymmword ptr [rip + .LCPI0_9]
+vfmadd213ps ymm6, ymm3, ymm4
+vfmadd213ps ymm5, ymm2, ymm4
+vmovaps     ymm4, ymmword ptr [rip + .LCPI0_10]
+vfmadd213ps ymm5, ymm2, ymm4
+vfmadd213ps ymm6, ymm3, ymm4
+vmovaps     ymm4, ymmword ptr [rip + .LCPI0_11]
+vfmadd213ps ymm6, ymm3, ymm4
+vfmadd213ps ymm5, ymm2, ymm4
+vmulps      ymm0, ymm0, ymm5
+vmulps      ymm1, ymm1, ymm6
+ret
+```
+
 ## Overview
 
 **zmath** library builds on top of Zig provided features and adds higher level functionality useful for game developers. Few fundamental types are provided ```F32x4```, ```F32x8```, ```F32x16```, ```Boolx4```, ```Boolx8``` and ```Boolx16```. List of all provided functions can be found [here](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig). I have investigated assembly code for each function and when compiler generated version wasn't efficient I have provided faster inline assembly for x86_64 architecture.
