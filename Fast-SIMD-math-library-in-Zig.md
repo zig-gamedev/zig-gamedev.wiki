@@ -45,6 +45,21 @@ Above concepts are very powerful because they allow us to write generic SIMD cod
 
 ## Example
 
+```zig
+const zm = @import("zmath.zig");
+
+const SimdType = zm.F32x16;
+// const SimdType = zm.F32x8;
+
+const num_elements = 16 * 1024 * 1024;
+
+fn processData() void {
+    var i: u32 = 0;
+    while (i < num_elements) : (i += zm.veclen(SimdType)) {
+    }
+}
+```
+
 ```asm
 vmovap      ymm1, ymm0
 vmulps      ymm0, ymm0, ymmword ptr [rip + .LCPI0_0]
@@ -180,5 +195,3 @@ Those functions treat F32x4 type as 2D, 3D or 4D vector. Number in the function 
 **5. Quaternion functions**
 
 ```pub const Quat = F32x4;```
-
-**X. Misc functions**
