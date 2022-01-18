@@ -1,4 +1,4 @@
-[zmath lib 0.2](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig) is available!
+January 2022: [zmath lib 0.2](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig) is available!
 
 ## Introduction
 
@@ -211,6 +211,38 @@ Those functions treat F32x4 type as 2D, 3D or 4D vector. Number in the function 
 
 ```pub const Mat = [4]F32x4;```
 
+All typical matrix operations are available. Some examples:
+
+```zig
+const speed = zm.f32x4s(10.0);
+const delta_time = zm.f32x4s(demo.frame_stats.delta_time);
+
+const transform = zm.mul(
+    zm.rotationX(demo.camera.pitch),
+    zm.rotationY(demo.camera.yaw)
+);
+var forward = zm.normalize3(
+    zm.mul(zm.f32x4(0.0, 0.0, 1.0, 0.0), transform)
+);
+
+zm.store(demo.camera.forward[0..], forward, 3);
+
+const right = speed * delta_time * zm.normalize3(zm.cross3(zm.f32x4(0.0, 1.0, 0.0, 0.0), forward));
+forward = speed * delta_time * forward;
+```
+
 **5. Quaternion functions**
 
 ```pub const Quat = F32x4;```
+
+All typical quaternion operations are available. Some examples:
+
+```zig
+const q0 = zm.quatFromMat(m0);
+const q1 = zm.quatFromMat(m1);
+const qp = zm.mul(q0, q1);
+
+const q = zm.slerp(q0, q1, 0.5);
+
+const m = zm.quatToMat(q);
+```
