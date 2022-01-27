@@ -1,4 +1,5 @@
 ## January 2022
+* 174 commits (1,127 in total)
 * [zmath lib 0.2](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig) is ready
   * Much improved API
   * Support for many common matrix operations
