@@ -1,5 +1,5 @@
 ## In Progress
-* ***[demo]*** XAudio2 [demo](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments) application (DSP + visualization)
+* ***[demo]*** Audio [demo](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments) application (DSP + visualization)
 
 ## Scheduled
 * ***[zbullet lib 0.1]*** Zig physics library based on cbullet and Bullet
