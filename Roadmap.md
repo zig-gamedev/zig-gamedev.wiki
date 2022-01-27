@@ -2,7 +2,7 @@
 * ***[demo]*** XAudio2 [demo](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments) application (DSP + visualization)
 
 ## Scheduled
-* ***[zbullet lib]*** Zig physics library based on cbullet and Bullet
+* ***[zbullet lib 0.1]*** Zig physics library based on cbullet and Bullet
 * ***[zmath lib 0.3]*** More useful math routines
 * ***[demo]*** Larger Mesh Shader demo that renders a lot of geometry and looks nice
 * ***[tracy lib]*** Extend Tracy Profiler markers API (callstacks)
