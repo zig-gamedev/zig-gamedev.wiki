@@ -2,8 +2,8 @@
 * 174 commits (1,127 in total)
 * [zmath lib 0.2](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig) is ready
   * Much improved API
-  * Support for many common matrix operations
-  * Support for many common quaternion operations
+  * Support for common matrix operations
+  * Support for common quaternion operations
   * More fast SIMD trigonometry functions (atan, atan2, asin, acos)
   * Support for vector width 16 (4 x SIMDx4, 2 x SIMDx8, SIMDx16)
 * Implemented 6 [intro applications](https://github.com/michal-z/zig-gamedev/tree/main/samples/intro) for people wanting to learn how to use the framework
