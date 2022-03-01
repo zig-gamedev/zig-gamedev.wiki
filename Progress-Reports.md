@@ -1,3 +1,20 @@
+## February 2022
+* [zmath 0.3 (wip)](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath)
+  * Added Fast Fourier Transform functions - fft(), ifft() + extensive test coverage
+  * Added few missing matrix functions (contributed by [Chris Heyes](https://github.com/hazeycode))
+* [zbullet 0.1 (wip)](https://github.com/michal-z/zig-gamedev/tree/main/libs/zbullet)
+  * Builds on top of our cbullet C API and provides Zig bindings for Bullet Physics SDK
+  * Added [intro 6 (wip)](https://github.com/michal-z/zig-gamedev/blob/main/samples/intro/src/intro6.zig) which shows how to use it
+  * Uses Zig General Purpose Allocator for all memory allocations inside Bullet
+* All libraries have been divided into standalone packages (it is now much easier for the users to take only selected components)
+* Added short READMEs for all libraries
+* Added top level build script
+  * `zig build` builds all sample applications and places them in `zig-out/bin` folder
+  * `zig build <sample_name>` builds sample applications named <sample_name>
+  * Removed batch files which are not needed anymore
+* Added a lot of D3D11 bindings (contributed by [Chris Heyes](https://github.com/hazeycode))
+* Cleaned up error handling code (contributed by [Chris Heyes](https://github.com/hazeycode))
+
 ## January 2022
 * 174 commits (1,127 in total)
 * [zmath lib 0.2](https://github.com/michal-z/zig-gamedev/blob/main/libs/common/zmath.zig) is ready
