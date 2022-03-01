@@ -15,6 +15,7 @@
 * Added a lot of D3D11 bindings (contributed by [Chris Heyes](https://github.com/hazeycode))
 * Cleaned up error handling code (contributed by [Chris Heyes](https://github.com/hazeycode))
 * Added visualization to [audio experiments](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments) sample application (still wip)
+* Direct2D and DirectWrite is now an optional dependency - first step for Linux compatibility (Wine)
 
 ## January 2022
 * 174 commits (1,127 in total)
