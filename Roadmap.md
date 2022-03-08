@@ -7,9 +7,9 @@
 
 ## Scheduled
 * ***[demo]*** Larger Mesh Shader demo that renders a lot of geometry and looks nice
-* ***[tracy lib]*** Extend Tracy Profiler markers API (callstacks)
-* ***[graphics lib]*** Handle window resizes and fullscreen mode
-* ***[cbullet lib]*** Add some missing functionality (convex sweep test, more functions for some constraint types)
+* ***[ztracy]*** Extend Tracy Profiler markers API (callstacks)
+* ***[zd3d12]*** Handle window resizes and fullscreen mode
+* ***[zbullet]*** Add some missing functionality (convex sweep test, more functions for some constraint types)
 
 ## In Planning
 * ***[game]*** First complete mini-game
