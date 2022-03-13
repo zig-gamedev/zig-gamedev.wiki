@@ -1,7 +1,6 @@
 ## In Progress
 * ***[demo]*** [Audio experiments](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments) sample application (DSP, visualization, FFT, will use zmath lib 0.3)
 * ***[zmath v0.3]*** More useful SIMD math routines (**cross-platform and standalone**)
-* ***[znoise v0.1]*** Noise generators (**cross-platform and standalone**)
 * ***[zmesh v0.1]*** Mesh generators (**cross-platform and standalone**)
 
 ## Scheduled
