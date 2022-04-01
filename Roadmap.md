@@ -1,5 +1,5 @@
 ## In Progress
-* ***[demo]*** [Audio experiments](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments) sample application (DSP, visualization, FFT, will use zmath lib 0.3)
+* ***[demo]*** [Audio experiments](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments) sample application (DSP, visualization, FFT, will use zmath v0.3)
 
 ## Scheduled
 * ***[demo]*** Larger Mesh Shader demo that renders a lot of geometry and looks nice
