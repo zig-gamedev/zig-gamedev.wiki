@@ -4,7 +4,7 @@
 * [zmesh v0.1](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmesh) released (cross-platform and standalone)
 * [znoise v0.1](https://github.com/michal-z/zig-gamedev/tree/main/libs/znoise) released (cross-platform and standalone)
 * [zenet](https://github.com/michal-z/zig-gamedev/tree/main/libs/zenet) released (cross-platform and standalone)
-* [ztracy](https://github.com/michal-z/zig-gamedev/tree/main/libs/ztracy) now exposes full Tracy profiler C API and is easier to use
+* [ztracy](https://github.com/michal-z/zig-gamedev/tree/main/libs/ztracy) now exposes full Tracy profiler C API and is easier to use (cross-platform and standalone)
 * Added [procedural mesh](https://github.com/michal-z/zig-gamedev/tree/main/samples/procedural_mesh) sample application
 * Added [minimal](https://github.com/michal-z/zig-gamedev/tree/main/samples/minimal) sample application
 * Added [network_test](https://github.com/michal-z/zig-gamedev/tree/main/samples/network_test) sample application
