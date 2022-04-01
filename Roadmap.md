@@ -4,7 +4,7 @@
 * ***[demo]*** Port 'procedural_mesh' demo from DX12 to WebGPU as an example (use mach/gpu, zmath, zmesh, znoise)
 
 ## Scheduled
-* ***[audio]*** Cross-platform audio based on [miniaudio](https://github.com/mackron/miniaudio)
+* ***[audio]*** Add cross-platform audio based on [miniaudio](https://github.com/mackron/miniaudio)
 * ***[zmath]*** Plan and implement zmath v0.4
 * ***[znoise]*** Add SIMD noise generators based on [FastNoise2](https://github.com/Auburn/FastNoise2)
 * ***[zmesh]*** Add fast polygon tesselator and triangulator
