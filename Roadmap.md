@@ -3,6 +3,7 @@
 
 ## Scheduled
 * ***[graphics]*** Integrate [mach/gpu](https://github.com/hexops/mach) (nice cross-platform 3D graphics based on WebGPU)
+* ***[audio]*** Cross-platform audio based on [miniaudio](https://github.com/mackron/miniaudio)
 * ***[demo]*** Larger Mesh Shader demo that renders a lot of geometry and looks nice
 * ***[zd3d12]*** Handle window resizes and fullscreen mode
 * ***[zbullet]*** Add some missing functionality (convex sweep test, more functions for some constraint types)
