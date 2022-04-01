@@ -8,7 +8,7 @@
 * Added [procedural mesh](https://github.com/michal-z/zig-gamedev/tree/main/samples/procedural_mesh) sample application
 * Added [minimal](https://github.com/michal-z/zig-gamedev/tree/main/samples/minimal) sample application
 * Added [network_test](https://github.com/michal-z/zig-gamedev/tree/main/samples/network_test) sample application
-* Completed [intro 6 (wip)](https://github.com/michal-z/zig-gamedev/blob/main/samples/intro)
+* Completed [intro 6](https://github.com/michal-z/zig-gamedev/blob/main/samples/intro)
 * Added top level 'test step', `zig build test` runs all project tests
 
 ## February 2022
