@@ -1,9 +1,9 @@
 ## March 2022
-* [zmath v0.3](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath) released
-* [zbullet v0.1](https://github.com/michal-z/zig-gamedev/tree/main/libs/zbullet) released
-* [zmesh v0.1](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmesh) released
-* [znoise v0.1](https://github.com/michal-z/zig-gamedev/tree/main/libs/znoise) released
-* [zenet](https://github.com/michal-z/zig-gamedev/tree/main/libs/zenet) released
+* [zmath v0.3](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath) released (cross-platform and standalone)
+* [zbullet v0.1](https://github.com/michal-z/zig-gamedev/tree/main/libs/zbullet) released (cross-platform and standalone)
+* [zmesh v0.1](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmesh) released (cross-platform and standalone)
+* [znoise v0.1](https://github.com/michal-z/zig-gamedev/tree/main/libs/znoise) released (cross-platform and standalone)
+* [zenet](https://github.com/michal-z/zig-gamedev/tree/main/libs/zenet) released (cross-platform and standalone)
 * [ztracy](https://github.com/michal-z/zig-gamedev/tree/main/libs/ztracy) now exposes full Tracy profiler C API and is easier to use
 * Added [procedural mesh](https://github.com/michal-z/zig-gamedev/tree/main/samples/procedural_mesh) sample application
 * Added [minimal](https://github.com/michal-z/zig-gamedev/tree/main/samples/minimal) sample application
