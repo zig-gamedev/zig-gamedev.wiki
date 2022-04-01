@@ -15,4 +15,4 @@
 * ***[zwin32]*** Add dxc compiler bindings (dxcapi.h)
 
 ## In Planning
-* ***[game]*** First complete mini-game
+* ***[game]*** Implement complete mini-game
