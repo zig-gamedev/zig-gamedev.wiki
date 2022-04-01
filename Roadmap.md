@@ -10,6 +10,8 @@
 * ***[demo]*** Larger Mesh Shader demo that renders a lot of geometry and looks nice
 * ***[zd3d12]*** Handle window resizes and fullscreen mode
 * ***[zbullet]*** Add some missing functionality (convex sweep test, more functions for some constraint types)
+* ***[zwin32]*** Add DirectStorage bindings
+* ***[zwin32]*** Add dxc compiler bindings (dxcapi.h)
 
 ## In Planning
 * ***[game]*** First complete mini-game
