@@ -2,6 +2,7 @@
 * ***[demo]*** [Audio experiments](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments) sample application (DSP, visualization, FFT, will use zmath v0.3)
 
 ## Scheduled
+* ***[graphics]*** Integrate [mach/gpu](https://github.com/hexops/mach) (nice cross-platform 3D graphics based on WebGPU)
 * ***[demo]*** Larger Mesh Shader demo that renders a lot of geometry and looks nice
 * ***[zd3d12]*** Handle window resizes and fullscreen mode
 * ***[zbullet]*** Add some missing functionality (convex sweep test, more functions for some constraint types)
