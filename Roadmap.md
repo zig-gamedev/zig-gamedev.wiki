@@ -1,10 +1,8 @@
 ## In Progress
 * ***[demo]*** [Audio experiments](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments) sample application (DSP, visualization, FFT, will use zmath lib 0.3)
-* ***[zmath v0.3]*** More useful SIMD math routines (**cross-platform and standalone**)
 
 ## Scheduled
 * ***[demo]*** Larger Mesh Shader demo that renders a lot of geometry and looks nice
-* ***[ztracy]*** Extend Tracy Profiler markers API (callstacks)
 * ***[zd3d12]*** Handle window resizes and fullscreen mode
 * ***[zbullet]*** Add some missing functionality (convex sweep test, more functions for some constraint types)
 
