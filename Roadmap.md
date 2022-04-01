@@ -8,7 +8,7 @@
 * ***[zmath]*** Plan and implement zmath v0.4
 * ***[znoise]*** Add SIMD noise generators based on [FastNoise2](https://github.com/Auburn/FastNoise2)
 * ***[zmesh]*** Add fast polygon tesselator and triangulator
-* ***[demo]*** Larger Mesh Shader demo that renders a lot of geometry and looks nice
+* ***[demo]*** Build second, larger Mesh Shader demo that renders a lot of geometry and looks nice
 * ***[zd3d12]*** Handle window resizes and fullscreen mode
 * ***[zbullet]*** Add some missing functionality (convex sweep test, more functions for some constraint types)
 * ***[zwin32]*** Add DirectStorage bindings
