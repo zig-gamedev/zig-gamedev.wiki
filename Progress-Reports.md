@@ -1,3 +1,15 @@
+## March 2022
+* [zmath v0.3](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath) released
+* [zbullet v0.1](https://github.com/michal-z/zig-gamedev/tree/main/libs/zbullet) released
+* [zmesh v0.1](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmesh) released
+* [znoise v0.1](https://github.com/michal-z/zig-gamedev/tree/main/libs/znoise) released
+* [zenet](https://github.com/michal-z/zig-gamedev/tree/main/libs/zenet) released
+* [ztracy](https://github.com/michal-z/zig-gamedev/tree/main/libs/ztracy) Now exposes full Tracy profiler C API
+* Added [procedural mesh](https://github.com/michal-z/zig-gamedev/tree/main/samples/procedural_mesh) sample application
+* Added [minimal](https://github.com/michal-z/zig-gamedev/tree/main/samples/minimal) sample application
+* Added [network_test](https://github.com/michal-z/zig-gamedev/tree/main/samples/network_test) sample application
+* Added top level 'test step', `zig build test` runs all project tests
+
 ## February 2022
 * [zmath 0.3 (wip)](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath)
   * Added Fast Fourier Transform functions - fft(), ifft() + extensive test coverage
