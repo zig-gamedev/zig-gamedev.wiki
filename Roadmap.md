@@ -8,11 +8,8 @@
 * ***[zmath]*** Plan and implement zmath v0.4
 * ***[znoise]*** Add SIMD noise generators based on [FastNoise2](https://github.com/Auburn/FastNoise2)
 * ***[zmesh]*** Add fast polygon tesselator and triangulator
-* ***[demo]*** Build another, larger Mesh Shader demo that renders a lot of geometry and looks nice
-* ***[zd3d12]*** Handle window resizes and fullscreen mode
+* ***[zmesh]*** Add bindings for meshoptimizer library
 * ***[zbullet]*** Add some missing functionality (convex sweep test, more functions for some constraint types)
-* ***[zwin32]*** Add DirectStorage bindings
-* ***[zwin32]*** Add dxc compiler bindings (dxcapi.h)
 
 ## In Planning
 * ***[game]*** Implement complete mini-game
