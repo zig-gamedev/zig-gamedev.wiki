@@ -1,8 +1,8 @@
 ## April 2022
 * zig-gamedev got new, fully cross-platform renderer based on WebGPU (uses [mach/gpu](https://github.com/hexops/mach/tree/main/gpu) bindings and its great build script).
 * Added [zgpu](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu), our helper library for working with WebGPU. Currently it provides handle-based resource pools and uniform buffer pool for efficient CPU -> GPU transfers. GPU mipmap generator is in the works.
-* Added [triangle (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/triangle_wgpu) sample application.
-* Added [procedural mesh (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/procedural_mesh_wgpu) sample application.
+* Added [triangle (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/triangle_wgpu) sample application (works on Windows, Linux and MacOS).
+* Added [procedural mesh (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/procedural_mesh_wgpu) sample application (works on Windows, Linux and MacOS).
 * [zmesh v0.2](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmesh) released (cross-platform and standalone).
 * [ztracy](https://github.com/michal-z/zig-gamedev/tree/main/libs/ztracy) got fibers support (contributed by [Brian Gold](https://github.com/briangold)).
 
