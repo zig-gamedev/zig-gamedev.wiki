@@ -1,8 +1,5 @@
 ## In Progress
-* ***[zgpu]*** Implement GPU-based mipmap generator
-* ***[demo]*** Port [physically based rendering](https://github.com/michal-z/zig-gamedev/tree/main/samples/physically_based_rendering) sample application to WebGPU
 * ***[zmath]*** Plan and implement zmath v0.4
-* ***[zmesh]*** Add full bindings for [cgltf](https://github.com/jkuhlmann/cgltf)
 
 ## Scheduled
 * ***[audio]*** Add cross-platform audio based on [miniaudio](https://github.com/mackron/miniaudio)
