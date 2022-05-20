@@ -1,6 +1,7 @@
 ## In Progress
 * ***[zmath]*** Plan and implement zmath v0.4
 * ***[audio]*** Add cross-platform audio based on [miniaudio](https://github.com/mackron/miniaudio)
+* ***[demo]*** Port our physics (zbullet) demo to WebGPU to make it fully cross-platfrom
 
 ## Scheduled
 * ***[znoise]*** Add SIMD noise generators based on [FastNoise2](https://github.com/Auburn/FastNoise2)
