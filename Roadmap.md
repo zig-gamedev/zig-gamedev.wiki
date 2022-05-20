@@ -1,8 +1,8 @@
 ## In Progress
 * ***[zmath]*** Plan and implement zmath v0.4
+* ***[audio]*** Add cross-platform audio based on [miniaudio](https://github.com/mackron/miniaudio)
 
 ## Scheduled
-* ***[audio]*** Add cross-platform audio based on [miniaudio](https://github.com/mackron/miniaudio)
 * ***[znoise]*** Add SIMD noise generators based on [FastNoise2](https://github.com/Auburn/FastNoise2)
 * ***[zmesh]*** Add fast polygon tesselator and triangulator
 * ***[zbullet]*** Add some missing functionality (convex sweep test, more functions for some constraint types)
