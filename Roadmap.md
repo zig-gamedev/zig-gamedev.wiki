@@ -7,7 +7,7 @@
 * ***[znoise]*** Add SIMD noise generators based on [FastNoise2](https://github.com/Auburn/FastNoise2)
 * ***[zmesh]*** Add fast polygon tesselator and triangulator
 * ***[zbullet]*** Add some missing functionality (convex sweep test, more functions for some constraint types)
-* ***[demo]*** Complete [audio experiments](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments) sample application (DSP, visualization, FFT)
+* ***[demo]*** Complete [audio experiments](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments) sample application (DSP, visualization, FFT) - make it cross-platform
 
 ## In Planning
 * ***[game]*** Implement complete mini-game
