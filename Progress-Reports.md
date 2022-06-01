@@ -1,3 +1,17 @@
+## May 2022
+* Implemented [physically based rendering (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/physically_based_rendering_wgpu) demo
+* Implemented [textured quad (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/textured_quad_wgpu) demo
+* Added [zpool](https://github.com/michal-z/zig-gamedev/tree/main/libs/zpool) library - generic pool & handle implementation (contributed by [Garett Bass](https://github.com/garettbass))
+* Cleanups, improvements and new features in [zgpu](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu):
+  * Completed our GPU mipmap generator
+  * We now use [zpool](https://github.com/michal-z/zig-gamedev/tree/main/libs/zpool) for resource pools and handles (contributed by [Garett Bass](https://github.com/garettbass))
+  * Simplified structure of the package (single folder)
+  * Added `zgpu.util` namespace which contains helper functions
+* Refactored our build system, build options and package dependencies handling
+* Added few helper functions to [zmath](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath) for better ergonomics
+* [zbullet](https://github.com/michal-z/zig-gamedev/tree/main/libs/zbullet) now uses multi-threading by default
+* Added [bullet physics test (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/bullet_physics_test_wgpu) demo which will showcase fast multi-threaded physics and cross-platform graphics (WIP)
+
 ## April 2022
 * zig-gamedev got new, fully cross-platform renderer based on WebGPU (uses [mach/gpu](https://github.com/hexops/mach/tree/main/gpu) bindings and its great build script).
 * Added [zgpu](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu), our helper library for working with WebGPU. Currently it provides:
