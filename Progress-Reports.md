@@ -11,7 +11,7 @@
 * Added few helper functions to [zmath](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath) for better ergonomics
 * [zbullet](https://github.com/michal-z/zig-gamedev/tree/main/libs/zbullet) now uses multi-threading by default
 * Added [bullet physics test (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/bullet_physics_test_wgpu) demo which will showcase fast multi-threaded physics and cross-platform graphics (WIP)
-* [zmesh](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmesh) got full binding to [cgltf](https://github.com/jkuhlmann/cgltf) library ([zcgltf](https://github.com/michal-z/zig-gamedev/blob/main/libs/zmesh/src/zcgltf.zig))
+* [zmesh](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmesh) got full bindings to [cgltf](https://github.com/jkuhlmann/cgltf) library ([zcgltf](https://github.com/michal-z/zig-gamedev/blob/main/libs/zmesh/src/zcgltf.zig))
 * [zmesh.Shape](https://github.com/michal-z/zig-gamedev/blob/main/libs/zmesh/src/Shape.zig) can now use 16-bit or 32-bit indices (set via build option)
 
 ## April 2022
