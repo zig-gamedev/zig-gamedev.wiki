@@ -1,8 +1,6 @@
 ## In Progress
 * ***[zmath]*** Plan and implement [zmath v0.4](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath)
-* ***[zaudio]*** Cross-platform and Ziggified audio based on [miniaudio](https://github.com/mackron/miniaudio)
-* ***[zbullet]*** [zbullet v0.2](https://github.com/michal-z/zig-gamedev/tree/main/libs/zbullet) - Ziggified physics based on [Bullet](https://github.com/bulletphysics/bullet3)
-* ***[demo]*** Port our [physics demo](https://github.com/michal-z/zig-gamedev/tree/main/samples/bullet_physics_test) to WebGPU to make it fully cross-platfrom
+* ***[zaudio]*** Cross-platform and Zig friendly audio based on [miniaudio](https://github.com/mackron/miniaudio)
 
 ## Scheduled
 * ***[znoise]*** Add SIMD noise generators based on [FastNoise2](https://github.com/Auburn/FastNoise2)
