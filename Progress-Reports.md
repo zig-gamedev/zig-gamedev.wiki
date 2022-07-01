@@ -8,6 +8,7 @@
 * Updated dependencies - Tracy 0.8.2, imgui 1.88, latest mach-glfw and mach-gpu
 * Added few helper functions to [zmath](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath) for better ergonomics
   * `orthographicOffCenterLh()` and `orthographicOffCenterRh()` contributed by [Michaël Larouche](https://github.com/mlarouche)
+* More Win32 bindings contributed by [Chris Heyes](https://github.com/hazeycode)
 
 ## May 2022
 * Implemented [physically based rendering (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/physically_based_rendering_wgpu) demo
