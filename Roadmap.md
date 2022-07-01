@@ -5,6 +5,7 @@
 
 ## Scheduled
 * ***[game]*** Implement complete mini-game
+* ***[zbullet]*** Re-work our bindings for easier usage
 * ***[znoise]*** Add SIMD noise generators based on [FastNoise2](https://github.com/Auburn/FastNoise2)
 * ***[zmesh]*** Add fast polygon tesselator and triangulator
 * ***[zbullet]*** Add some missing functionality (convex sweep test, more functions for some constraint types)
