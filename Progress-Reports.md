@@ -1,3 +1,11 @@
+## June 2022
+* Implemented [bullet physics test (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/bullet_physics_test_wgpu) demo which features fast multi-threaded physics and cross-platform graphics
+* Released [cbullet v0.2](https://github.com/michal-z/zig-gamedev/tree/main/libs/zbullet) and [zbullet v0.2](https://github.com/michal-z/zig-gamedev/tree/main/libs/zbullet)
+* Released [zaudio v0.1](https://github.com/michal-z/zig-gamedev/tree/main/libs/zaudio) - Zig bindings for great [miniaudio](https://github.com/mackron/miniaudio) library
+* Implemented [zmath benchmarks](https://github.com/michal-z/zig-gamedev/blob/main/libs/zmath/src/benchmark.zig)
+* Added [zgui](https://github.com/michal-z/zig-gamedev/blob/main/libs/zgpu/src/zgui.zig) - Zig friendly bindings for imgui library (WIP)
+* Added few helper functions to [zmath](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath) for better ergonomics
+
 ## May 2022
 * Implemented [physically based rendering (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/physically_based_rendering_wgpu) demo
 * Implemented [textured quad (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/textured_quad_wgpu) demo
