@@ -7,7 +7,7 @@
 * Added [zgui](https://github.com/michal-z/zig-gamedev/blob/main/libs/zgpu/src/zgui.zig) - Zig friendly bindings for imgui library (WIP)
 * Updated dependencies - Tracy 0.8.2, imgui 1.88, latest mach-glfw and mach-gpu
 * Added few helper functions to [zmath](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath) for better ergonomics
-  * orthographicOffCenterLh(), orthographicOffCenterRh() contributed by [Michaël Larouche](https://github.com/mlarouche)
+  * `orthographicOffCenterLh()` and `orthographicOffCenterRh()` contributed by [Michaël Larouche](https://github.com/mlarouche)
 
 ## May 2022
 * Implemented [physically based rendering (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/physically_based_rendering_wgpu) demo
