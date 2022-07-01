@@ -5,7 +5,7 @@
 * Added [audio experiments (demo)](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments_wgpu) demo - cross-platform audio, graphics, audio filters, zmath FFT, etc. (WIP)
 * Implemented [zmath benchmarks](https://github.com/michal-z/zig-gamedev/blob/main/libs/zmath/src/benchmark.zig)
 * Added [zgui](https://github.com/michal-z/zig-gamedev/blob/main/libs/zgpu/src/zgui.zig) - Zig friendly bindings for imgui library (WIP)
-* Updated dependencies: Tracy 0.8.2, imgui 1.88, latest mach-glfw and mach-gpu
+* Updated dependencies - Tracy 0.8.2, imgui 1.88, latest mach-glfw and mach-gpu
 * Added few helper functions to [zmath](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath) for better ergonomics
 
 ## May 2022
