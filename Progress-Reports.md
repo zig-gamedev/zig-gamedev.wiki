@@ -1,10 +1,10 @@
 ## July 2022
 * [zgpu v0.2](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu) has been released:
   * Added very lightweight, single file, zero-overhead [WebGPU bindings](https://github.com/michal-z/zig-gamedev/blob/main/libs/zgpu/src/wgpu.zig)
-  * Added [zgui](https://github.com/michal-z/zig-gamedev/blob/main/libs/zgpu/src/zgui.zig) - bindings for [dear imgui](https://github.com/ocornut/imgui) with nice and easy to use interface
+  * Added [zgui](https://github.com/michal-z/zig-gamedev/blob/main/libs/zgpu/src/zgui.zig) - bindings for [dear imgui](https://github.com/ocornut/imgui) library with nice and easy to use interface
 * Implemented [gui test (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/gui_test_wgpu) sample application
 * [zaudio v0.2](https://github.com/michal-z/zig-gamedev/tree/main/libs/zaudio) has been released:
-  * Node graphs 
+  * Node graphs
   * Audio filters (low-pass, high-pass, notch, peak, low shelf, high shelf, delay)
   * Data sources (waveform generators, noise generators)
   * API cleanups and improvements
