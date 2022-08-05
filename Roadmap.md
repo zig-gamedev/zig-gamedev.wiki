@@ -1,5 +1,7 @@
 ## In Progress
 * ***[zmath v0.4]*** More optimized SIMD routines
+* Investigate C API for [Jolt Physics](https://github.com/jrouwe/JoltPhysics)
+* Expose more features in zgui
 
 ## Scheduled
 * ***[game]*** Implement complete mini-game
