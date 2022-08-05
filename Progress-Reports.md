@@ -1,3 +1,15 @@
+## July 2022
+* [zgpu v0.2](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu) has been released:
+  * Added very lightweight, single file, zero-overhead [WebGPU bindings](https://github.com/michal-z/zig-gamedev/blob/main/libs/zgpu/src/wgpu.zig)
+  * Added [zgui](https://github.com/michal-z/zig-gamedev/blob/main/libs/zgpu/src/zgui.zig): [dear imgui](https://github.com/ocornut/imgui) bindings with nice, easy to use interface
+* Implemented [gui test (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/gui_test_wgpu) sample application
+* [zaudio v0.2](https://github.com/michal-z/zig-gamedev/tree/main/libs/zaudio) has been released:
+  * Node graphs 
+  * Audio filters (low-pass, high-pass, notch, peak, low shelf, high shelf, delay)
+  * Data sources (waveform generators, noise generators)
+  * API cleanups and improvements
+* Implemented [audio experiments (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments_wgpu) sample application ([video](https://youtu.be/UvNJn2Ok16w))
+
 ## June 2022
 * Implemented [bullet physics test (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/bullet_physics_test_wgpu) demo which features fast multi-threaded physics and cross-platform graphics
 * Released [cbullet v0.2](https://github.com/michal-z/zig-gamedev/tree/main/libs/zbullet) and [zbullet v0.2](https://github.com/michal-z/zig-gamedev/tree/main/libs/zbullet)
