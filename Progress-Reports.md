@@ -1,3 +1,13 @@
+## August 2022
+* All cross-platform demos and libs are now compatible with Zig stage3 compiler
+* `zgui` has been extracted from `zgpu` and is now a separate lib
+* `zstbi` has been extracted from `zgpu` and is now a separate lib
+* All submodules have been removed from the project (for easier vendoring)
+* Added `zglfw` - simple and lightweight GLFW 3.3.8 bindings with no translate-c dependency (functional but not yet complete)
+* Added `JoltC` - C bindings for excellent [Jolt Physics](https://github.com/jrouwe/JoltPhysics)(still WIP)
+* [Connor Rowland](https://github.com/ckrowland) added [ImPlot](https://github.com/epezent/implot) support to `zgui` (thanks!)
+* [Chris Heyes](https://github.com/hazeycode) helped with `JoltC` (thanks!)
+
 ## July 2022
 * [zgpu v0.2](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu) has been released:
   * Added very lightweight, single file, zero-overhead [WebGPU bindings](https://github.com/michal-z/zig-gamedev/blob/main/libs/zgpu/src/wgpu.zig)
