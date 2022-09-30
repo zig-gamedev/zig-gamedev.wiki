@@ -1,12 +1,9 @@
 ## In Progress
-* ***[zmath v0.4]*** More optimized SIMD routines
-* Investigate C API for [Jolt Physics](https://github.com/jrouwe/JoltPhysics)
-* Expose more features in zgui
+* ***[zmath v0.9]*** This release will have "almost stable" API
+* ***[zaudio v0.9]*** This release will have "almost stable" API
+* ***[zgpu v0.9]*** This release will have "almost stable" API
+* ***[zphysics v0.0.1]*** Release first version based on Jolt Physics (using our C bindings)
 
 ## Scheduled
 * ***[game]*** Implement complete mini-game
 * ***[znoise]*** Add SIMD noise generators based on [FastNoise2](https://github.com/Auburn/FastNoise2)
-* ***[zmesh]*** Add fast polygon tesselator and triangulator
-* ***[zbullet]*** Add some missing functionality (convex sweep test, more functions for some constraint types)
-
-## In Planning
