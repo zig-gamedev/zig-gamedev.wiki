@@ -7,6 +7,6 @@ Today, I'm happy to share that the [project](https://github.com/michal-z/zig-gam
 * Has 38 awesome GitHub Sponsors
 * Is used by at least [5 other projects](https://github.com/michal-z/zig-gamedev#projects-using-zig-gamedev)
 * Contains growing number of Zig friendly and cross-platform [libraries](https://github.com/michal-z/zig-gamedev#libraries)
-* As a foundation has been built, project will now focus on creating mini-games
+* As a foundation is ready, project will now focus on creating mini-games
 
 Project home: https://github.com/michal-z/zig-gamedev
