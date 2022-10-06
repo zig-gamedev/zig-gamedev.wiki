@@ -1,4 +1,4 @@
-1 year ago I released [zig-gamedev project](https://github.com/michal-z/zig-gamedev) ([old HN link](https://news.ycombinator.com/item?id=28897469)).
+1 year ago I released [zig-gamedev project](https://github.com/michal-z/zig-gamedev) ([old HN submission](https://news.ycombinator.com/item?id=28897469)).
 
 Today, I'm happy to share that the [project](https://github.com/michal-z/zig-gamedev) is growing:
 
@@ -12,7 +12,7 @@ Today, I'm happy to share that the [project](https://github.com/michal-z/zig-gam
 Project home: https://github.com/michal-z/zig-gamedev
 
 
-<img src="https://github.com/michal-z/zig-gamedev/blob/main/samples/physically_based_rendering_wgpu/screenshot1.jpg" height="300">
-<img src="https://github.com/michal-z/zig-gamedev/blob/main/samples/bullet_physics_test_wgpu/screenshot.jpg" height="300">
-<img src="https://github.com/michal-z/zig-gamedev/blob/main/samples/audio_experiments_wgpu/screenshot.png" height="300">
-<img src="https://github.com/michal-z/zig-gamedev/blob/main/samples/procedural_mesh_wgpu/screenshot.png" height="300">
+<img src="https://github.com/michal-z/zig-gamedev/blob/main/samples/physically_based_rendering_wgpu/screenshot1.jpg" width="200">
+<img src="https://github.com/michal-z/zig-gamedev/blob/main/samples/bullet_physics_test_wgpu/screenshot.jpg" width="200">
+<img src="https://github.com/michal-z/zig-gamedev/blob/main/samples/audio_experiments_wgpu/screenshot.png" width="200">
+<img src="https://github.com/michal-z/zig-gamedev/blob/main/samples/procedural_mesh_wgpu/screenshot.png" width="200">
