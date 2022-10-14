@@ -1,5 +1,4 @@
 ## In Progress
-* ***[zmath v0.9]*** - This release will have "almost stable" API
 * ***[zphysics v0.0.1]*** - First release based on Jolt Physics (using our C bindings)
 
 ## Scheduled
