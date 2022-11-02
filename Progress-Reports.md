@@ -29,8 +29,9 @@
 * Added [layers (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/layers_wgpu) sample application (contributed by [Pyrolistical](https://github.com/Pyrolistical))
 * [zglfw](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmesh) exposes more functionality now
 * Improved root `build.zig`
-* [Jolt Physics C bindings](https://github.com/michal-z/zig-gamedev/tree/main/libs/zjolt/libs/JoltC) expose much more functionality now
-
+* [Jolt Physics C bindings](https://github.com/michal-z/zig-gamedev/blob/main/libs/zphysics/libs/JoltC/JoltC.h) expose much more functionality now
+* Added [system-sdk](https://github.com/michal-z/zig-gamedev/tree/main/libs/system-sdk) - minimal package that contains all system dependencies for Windows, macOS and Linux
+* Removed all symlinks from the project
 
 ## August 2022
 * All cross-platform demos and libs are now compatible with Zig stage3 compiler
