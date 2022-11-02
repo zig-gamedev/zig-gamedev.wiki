@@ -1,3 +1,32 @@
+## September, October 2022
+* [zgpu v0.9](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu) has been released:
+  * This release provides stable API (only minor breaking changes are possible from now on)
+  * Dawn binaries are now fetched as a submodule using Git LFS (no more curl dependency)
+  * Small fixes and API improvements
+* [zgui v0.9](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgui) has been released:
+  * This release provides stable API (only minor breaking changes are possible from now on)
+  * Added DrawList API
+  * Added Menus, Tabs and Popups
+  * Plot API has been refactored and now exposes much more features
+  * Small fixes and API improvements
+* [zaudio v0.9](https://github.com/michal-z/zig-gamedev/tree/main/libs/zaudio) has been released:
+  * This release provides stable API (only minor breaking changes are possible from now on)
+  * Removed translate-c dependency
+  * Small fixes and API improvements
+* [zmath v0.9](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath) has been released:
+  * This release provides stable API (only minor breaking changes are possible from now on)
+  * Removed all workarounds for compiler bugs
+  * Added `qidentity()`
+  * Small fixes and API improvements
+* [zstbi v0.9](https://github.com/michal-z/zig-gamedev/tree/main/libs/zstbi) has been released:
+  * This release provides stable API (only minor breaking changes are possible from now on)
+  * Completely redesigned API
+* [zmesh v0.9](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmesh) has been released:
+  * This release provides stable API (only minor breaking changes are possible from now on)
+  * Small fixes and API improvements
+* `zglfw` exposes much more functionality now
+* Improved root `build.zig`
+
 ## August 2022
 * All cross-platform demos and libs are now compatible with Zig stage3 compiler
 * `zgui` has been extracted from `zgpu` and is now a separate lib
