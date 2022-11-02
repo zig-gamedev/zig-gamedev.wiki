@@ -27,7 +27,7 @@
 * Added [zjobs v0.1](https://github.com/michal-z/zig-gamedev/tree/main/libs/zjobs) - generic job queue implementation (contributed by [Garett Bass](https://github.com/garettbass))
 * Added [instanced pills (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/instanced_pills_wgpu) sample application (contributed by [Pyrolistical](https://github.com/Pyrolistical))
 * Added [layers (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/layers_wgpu) sample application (contributed by [Pyrolistical](https://github.com/Pyrolistical))
-* `zglfw` exposes much more functionality now
+* [zglfw](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmesh) exposes more functionality now
 * Improved root `build.zig`
 * [Jolt Physics C bindings](https://github.com/michal-z/zig-gamedev/tree/main/libs/zjolt/libs/JoltC) expose much more functionality now
 
