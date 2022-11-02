@@ -1,7 +1,7 @@
 ## September, October 2022
 * [zgpu v0.9](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu) has been released:
   * This release provides stable API (only minor breaking changes are possible from now on)
-  * Dawn binaries are now fetched as a submodule using Git LFS (no more curl dependency)
+  * Dawn binaries are now fetched as a submodule using Git LFS (no more `curl` dependency)
   * Small fixes and API improvements
 * [zgui v0.9](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgui) has been released:
   * This release provides stable API (only minor breaking changes are possible from now on)
