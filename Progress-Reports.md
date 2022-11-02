@@ -24,8 +24,13 @@
 * [zmesh v0.9](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmesh) has been released:
   * This release provides stable API (only minor breaking changes are possible from now on)
   * Small fixes and API improvements
+* Added [zjobs v0.1](https://github.com/michal-z/zig-gamedev/tree/main/libs/zjobs) - generic job queue implementation (contributed by [Garett Bass](https://github.com/garettbass))
+* Added [instanced pills (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/instanced_pills_wgpu) sample application (contributed by [Pyrolistical](https://github.com/Pyrolistical))
+* Added [layers (wgpu)](https://github.com/michal-z/zig-gamedev/tree/main/samples/layers_wgpu) sample application (contributed by [Pyrolistical](https://github.com/Pyrolistical))
 * `zglfw` exposes much more functionality now
 * Improved root `build.zig`
+* [Jolt Physics C bindings](https://github.com/michal-z/zig-gamedev/tree/main/libs/zjolt/libs/JoltC) expose much more functionality now
+
 
 ## August 2022
 * All cross-platform demos and libs are now compatible with Zig stage3 compiler
