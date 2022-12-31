@@ -25,7 +25,7 @@
   * [Rasterization](https://github.com/michal-z/zig-gamedev/blob/main/samples/rasterization) in slow motion demo is back
   * [Bindless](https://github.com/michal-z/zig-gamedev/blob/main/samples/bindless) demo is back
 * [zmath](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath):
-  * Version 0.9.5 has been released with minor fixes and a new 'util' module (contributed by [Anders Elfgren](https://github.com/Srekel))
+  * Version 0.9.5 has been released with minor fixes and a new `util` module (contributed by [Anders Elfgren](https://github.com/Srekel))
 
 ## September, October 2022
 * [zgpu v0.9](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu) has been released:
