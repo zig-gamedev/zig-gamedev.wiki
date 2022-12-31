@@ -21,7 +21,7 @@
   * This required a significant re-write of our Win32 bindings (COM interfaces in particular)
   * [Raytracing](https://github.com/michal-z/zig-gamedev/blob/main/samples/simple_raytracer) demo is back
   * [Mesh shader](https://github.com/michal-z/zig-gamedev/blob/main/samples/mesh_shader_test) demo is back
-  * [Rasterization](https://github.com/michal-z/zig-gamedev/blob/main/samples/rasterization) is slow motion demo is back
+  * [Rasterization](https://github.com/michal-z/zig-gamedev/blob/main/samples/rasterization) in slow motion demo is back
   * [Bindless](https://github.com/michal-z/zig-gamedev/blob/main/samples/bindless) demo is back
 
 ## September, October 2022
