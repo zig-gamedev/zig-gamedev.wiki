@@ -17,6 +17,7 @@
   * Exposed viewport fields
   * Exposed Table API
   * Exposed color functions
+  * Exposed API for managing custom `DrawList`s
   * Thanks to [Jack](https://github.com/Jack-Ji) and [Pyrolistical](https://github.com/Pyrolistical) for contributions
 * DirectX 12 libraries and demos have been finally ported to Zig stage3 compiler:
   * This required a significant re-write of our Win32 bindings (COM interfaces in particular)
