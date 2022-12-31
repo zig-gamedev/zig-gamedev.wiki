@@ -10,7 +10,7 @@
   * Version 0.9.2 has been released with some API cleanups and simplifications
   * [miniaudio](https://github.com/mackron/miniaudio) has been updated to the latest version
 * [zglfw](https://github.com/michal-z/zig-gamedev/tree/main/libs/zglfw):
-  * Version 0.5.0 has been released with more complete and simpler API
+  * Version 0.5.2 has been released with more complete and simpler API
 * [zgui](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgui):
   * Updated [dear imgui](https://github.com/ocornut/imgui) and [implot](https://github.com/epezent/implot) to the latest versions
   * Exposed modal popup API
