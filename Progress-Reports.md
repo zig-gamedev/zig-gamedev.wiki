@@ -5,6 +5,9 @@
 * [zphysics](https://github.com/michal-z/zig-gamedev/tree/main/libs/zphysics):
   * Released [JoltC v0.0.2](https://github.com/michal-z/zig-gamedev/tree/main/libs/zphysics/libs) C bindings for [Jolt Physics C++](https://github.com/jrouwe/JoltPhysics)
   * A lot of work has been done on [Zig bindings](https://github.com/michal-z/zig-gamedev/blob/main/libs/zphysics/src/zphysics.zig) for Jolt Physics C++
+* [zaudio](https://github.com/michal-z/zig-gamedev/tree/main/libs/zaudio):
+  * Version 0.9.2 has been released with some API cleanups and simplifications
+  * [miniaudio](https://github.com/mackron/miniaudio) has been updated to the latest version
 
 ## September, October 2022
 * [zgpu v0.9](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu) has been released:
