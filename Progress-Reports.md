@@ -1,3 +1,11 @@
+## November, December 2022
+* [zgpu](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu):
+  * Significantly reduced Dawn (WebGPU) binaries, for example, `dawn.lib` went from 123 MB to 39 MB on Windows
+  * Updated Dawn binaries, they are now build from the latest source code as of 2022.11.04
+* [zphysics](https://github.com/michal-z/zig-gamedev/tree/main/libs/zphysics):
+  * Released [JoltC v0.0.2](https://github.com/michal-z/zig-gamedev/tree/main/libs/zphysics/libs) C bindings for [Jolt Physics C++](https://github.com/jrouwe/JoltPhysics)
+  * A lot of work has been done on [Zig bindings](https://github.com/michal-z/zig-gamedev/blob/main/libs/zphysics/src/zphysics.zig) for Jolt Physics C++
+
 ## September, October 2022
 * [zgpu v0.9](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu) has been released:
   * This release provides stable API (only minor breaking changes are possible from now on)
