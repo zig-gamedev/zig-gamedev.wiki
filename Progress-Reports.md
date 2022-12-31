@@ -17,12 +17,15 @@
   * Exposed viewport fields
   * Exposed Table API
   * Exposed color functions
-* DirectX 12 libraries and demos have been finally ported to Zig stage3 compiler
+  * Thanks to [Jack](https://github.com/Jack-Ji) and [Pyrolistical](https://github.com/Pyrolistical) for contributions
+* DirectX 12 libraries and demos have been finally ported to Zig stage3 compiler:
   * This required a significant re-write of our Win32 bindings (COM interfaces in particular)
   * [Raytracing](https://github.com/michal-z/zig-gamedev/blob/main/samples/simple_raytracer) demo is back
   * [Mesh shader](https://github.com/michal-z/zig-gamedev/blob/main/samples/mesh_shader_test) demo is back
   * [Rasterization](https://github.com/michal-z/zig-gamedev/blob/main/samples/rasterization) in slow motion demo is back
   * [Bindless](https://github.com/michal-z/zig-gamedev/blob/main/samples/bindless) demo is back
+* [zmath](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath):
+  * Version 0.9.5 has been released with minor fixes and a new 'util' module (contributed by [Anders Elfgren](https://github.com/Srekel))
 
 ## September, October 2022
 * [zgpu v0.9](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu) has been released:
