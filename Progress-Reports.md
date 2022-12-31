@@ -15,6 +15,8 @@
   * Updated [dear imgui](https://github.com/ocornut/imgui) and [implot](https://github.com/epezent/implot) to the latest versions
   * Exposed modal popup API
   * Exposed viewport fields
+  * Exposed Table API
+  * Exposed color functions
 
 ## September, October 2022
 * [zgpu v0.9](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu) has been released:
