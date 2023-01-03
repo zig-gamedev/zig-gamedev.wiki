@@ -1,3 +1,7 @@
+## January 2023
+* [zaudio](https://github.com/michal-z/zig-gamedev/tree/main/libs/zaudio):
+  * Added `AudioBuffer` which is a higher-level `DataSource` that can be used to create sounds from data in memory
+
 ## November, December 2022
 * [zgpu](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu):
   * Significantly reduced Dawn (WebGPU) binaries, for example, `dawn.lib` went from 123 MB to 39 MB on Windows
