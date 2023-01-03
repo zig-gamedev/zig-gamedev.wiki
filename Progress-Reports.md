@@ -1,6 +1,6 @@
 ## January 2023
 * [zaudio](https://github.com/michal-z/zig-gamedev/tree/main/libs/zaudio):
-  * Added `AudioBuffer` which is a higher-level `DataSource` that can be used to create sounds from data in memory
+  * Added `AudioBuffer` which is a higher-level `DataSource` it can be used to create sounds from memory
 
 ## November, December 2022
 * [zgpu](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu):
