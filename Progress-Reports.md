@@ -1,6 +1,8 @@
 ## January 2023
 * [zaudio](https://github.com/michal-z/zig-gamedev/tree/main/libs/zaudio):
   * Added `AudioBuffer` which is a higher-level `DataSource` and can be used to create sounds from memory
+* [zgui](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgui):
+  * Added `getItemRectMax()` and `getItemRectMin()` functions (contributed by [Yusuf Bera Ertan](https://github.com/yusdacra))
 
 ## November, December 2022
 * [zgpu](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu):
