@@ -3,6 +3,11 @@
   * Added `AudioBuffer` which is a higher-level `DataSource` and can be used to create sounds from memory
 * [zgui](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgui):
   * Added `getItemRectMax()` and `getItemRectMin()` functions (contributed by [Yusuf Bera Ertan](https://github.com/yusdacra))
+  * Updated 'dear imgui' to the latest version (1.89.2)
+* [zwin32](https://github.com/michal-z/zig-gamedev/tree/main/libs/zwin32):
+  * Updated DirectX 12 binaries to the latest versions (D3D12Core.dll, dxc compiler etc.)
+* [zd3d12](https://github.com/michal-z/zig-gamedev/tree/main/libs/zd3d12):
+  * Upload heap capacity is now a build option (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
 
 ## November, December 2022
 * [zgpu](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu):
