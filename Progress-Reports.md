@@ -6,6 +6,7 @@
   * Updated 'dear imgui' to the latest version (1.89.2)
 * [zwin32](https://github.com/michal-z/zig-gamedev/tree/main/libs/zwin32):
   * Updated DirectX 12 binaries to the latest versions (D3D12Core.dll, dxc compiler etc.)
+  * Added latest interfaces to `d3d12.zig` (`IDevice11`, `IGraphicsCommandList9`, etc.)
 * [zd3d12](https://github.com/michal-z/zig-gamedev/tree/main/libs/zd3d12):
   * Upload heap capacity is now a build option (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
 * [zstbi](https://github.com/michal-z/zig-gamedev/tree/main/libs/zstbi):
