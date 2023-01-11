@@ -8,6 +8,8 @@
   * Updated DirectX 12 binaries to the latest versions (D3D12Core.dll, dxc compiler etc.)
 * [zd3d12](https://github.com/michal-z/zig-gamedev/tree/main/libs/zd3d12):
   * Upload heap capacity is now a build option (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
+* [zstbi](https://github.com/michal-z/zig-gamedev/tree/main/libs/zstbi):
+  * Added support for image writing and resizing (contributed by [Yusuf Bera Ertan](https://github.com/yusdacra))
 
 ## November, December 2022
 * [zgpu](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu):
