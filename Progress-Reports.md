@@ -1,5 +1,5 @@
 ## January 2023
-* (Re-)Added [audio playback test](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_playback_test) sample application
+* (Re-)Added [audio playback test](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_playback_test) sample application (DirectX 12, WASAPI)
 * [zaudio](https://github.com/michal-z/zig-gamedev/tree/main/libs/zaudio):
   * Added `AudioBuffer` which is a higher-level `DataSource` and can be used to create sounds from memory
 * [zgui](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgui):
