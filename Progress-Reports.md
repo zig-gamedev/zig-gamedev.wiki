@@ -1,6 +1,7 @@
 ## January 2023
 * (Re-)Added [audio playback test](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_playback_test) sample application (DirectX 12, WASAPI)
 * (Re-)Added [audio experiments](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments) sample application (DirectX 12, XAudio2)
+* (Re-)Added [directml convolution test](https://github.com/michal-z/zig-gamedev/tree/main/samples/directml_convolution_test) sample application (DirectX 12, DirectML)
 * [zaudio](https://github.com/michal-z/zig-gamedev/tree/main/libs/zaudio):
   * Added `AudioBuffer` which is a higher-level `DataSource` and can be used to create sounds from memory
 * [zgui](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgui):
@@ -11,6 +12,7 @@
   * Updated DirectX 12 binaries to the latest versions (D3D12Core.dll, dxc compiler etc.)
   * Added latest interfaces to `d3d12.zig` (`IDevice11`, `IGraphicsCommandList9`, etc.)
   * Updated bindings to use `packed struct(UINT)` for 'flag types' (instead of just `UINT`)
+  * Code re-org, moved `kernel32`, `user32`, etc. to a single namespace `w32.zig`.
 * [zd3d12](https://github.com/michal-z/zig-gamedev/tree/main/libs/zd3d12):
   * Upload heap capacity is now a build option (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
 * [zstbi](https://github.com/michal-z/zig-gamedev/tree/main/libs/zstbi):
