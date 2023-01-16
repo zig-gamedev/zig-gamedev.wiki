@@ -2,6 +2,7 @@
 * (Re-)Added [audio playback test](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_playback_test) sample application (DirectX 12, WASAPI)
 * (Re-)Added [audio experiments](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments) sample application (DirectX 12, XAudio2)
 * (Re-)Added [directml convolution test](https://github.com/michal-z/zig-gamedev/tree/main/samples/directml_convolution_test) sample application (DirectX 12, DirectML)
+* (Re-)Added [zxaudio2](https://github.com/michal-z/zig-gamedev/tree/main/libs/zxaudio2) XAudio2 helper library
 * [zaudio](https://github.com/michal-z/zig-gamedev/tree/main/libs/zaudio):
   * Added `AudioBuffer` which is a higher-level `DataSource` and can be used to create sounds from memory
 * [zgui](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgui):
