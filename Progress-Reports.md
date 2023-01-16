@@ -8,6 +8,7 @@
   * Added `getItemRectMax()` and `getItemRectMin()` functions (contributed by [Yusuf Bera Ertan](https://github.com/yusdacra))
   * Updated 'dear imgui' to the latest version (1.89.2)
   * Added `addInputCharactersUTF8()` + some minor fixes (contributed by [Aksel Hjerpbakk](https://github.com/Avokadoen))
+  * Exposed `isMouseDoubleClicked()`, `setKeyboardFocusHere()` and `beginPopupContextWindow()` (contributed by [Aksel Hjerpbakk](https://github.com/Avokadoen))
 * [zwin32](https://github.com/michal-z/zig-gamedev/tree/main/libs/zwin32):
   * Updated DirectX 12 binaries to the latest versions (D3D12Core.dll, dxc compiler etc.)
   * Added latest interfaces to `d3d12.zig` (`IDevice11`, `IGraphicsCommandList9`, etc.)
