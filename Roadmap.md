@@ -1,6 +1,7 @@
 ## In Progress
 * ***[zphysics v0.0.2]*** - First release based on Jolt Physics (using our C bindings)
 * ***[zflecs v0.0.1]*** - Zig binding for flecs ECS
+* DirectStorage 1.1 bindings
 
 ## Scheduled
 * AMD FSR 2 for DirectX 12 renderer
