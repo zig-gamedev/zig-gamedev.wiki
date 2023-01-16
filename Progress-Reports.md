@@ -11,7 +11,7 @@
   * Added `addInputCharactersUTF8()` + some minor fixes (contributed by [Aksel Hjerpbakk](https://github.com/Avokadoen))
   * Exposed `isMouseDoubleClicked()`, `setKeyboardFocusHere()` and `beginPopupContextWindow()` (contributed by [Aksel Hjerpbakk](https://github.com/Avokadoen))
 * [zwin32](https://github.com/michal-z/zig-gamedev/tree/main/libs/zwin32):
-  * Updated DirectX 12 binaries to the latest versions (D3D12Core.dll, dxc compiler etc.)
+  * Updated binaries to the latest versions (D3D12Core, XAudio2, DirectML, dxc compiler etc.)
   * Added latest interfaces to `d3d12.zig` (`IDevice11`, `IGraphicsCommandList9`, etc.)
   * Updated bindings to use `packed struct(UINT)` for 'flag types' (instead of just `UINT`)
   * Code re-org, moved `kernel32`, `user32`, etc. to a single namespace `w32.zig`.
