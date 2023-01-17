@@ -1,6 +1,7 @@
 ## In Progress
 * ***[zphysics v0.0.2]*** - First release based on Jolt Physics (using our C bindings)
 * ***[zflecs v0.0.1]*** - Zig binding for flecs ECS
+* Make Windows samples compatible with Linux (via Wine)
 * DirectStorage 1.1 bindings
 
 ## Scheduled
