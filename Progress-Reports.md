@@ -15,7 +15,7 @@
   * Updated binaries to the latest versions (D3D12Core, XAudio2, DirectML, dxc compiler etc.)
   * Added latest interfaces to `d3d12.zig` (`IDevice11`, `IGraphicsCommandList9`, etc.)
   * Updated bindings to use `packed struct(UINT)` for 'flag types' (instead of just `UINT`)
-  * Code re-org, moved `kernel32`, `user32`, etc. to a single namespace `w32.zig`.
+  * Code re-org, moved `kernel32`, `user32`, etc. to a single namespace (`w32.zig`).
   * Added `dxc` (HLSL shader compiler) binaries for Linux
 * [zd3d12](https://github.com/michal-z/zig-gamedev/tree/main/libs/zd3d12):
   * Upload heap capacity is now a build option (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
