@@ -10,6 +10,7 @@
   * Updated 'dear imgui' to the latest version (1.89.2)
   * Added `addInputCharactersUTF8()` + some minor fixes (contributed by [Aksel Hjerpbakk](https://github.com/Avokadoen))
   * Exposed `isMouseDoubleClicked()`, `setKeyboardFocusHere()` and `beginPopupContextWindow()` (contributed by [Aksel Hjerpbakk](https://github.com/Avokadoen))
+  * Exposed `setClipboardText()` and `getClipboardText()` (contributed by [Yusuf Bera Ertan](https://github.com/yusdacra))
 * [zwin32](https://github.com/michal-z/zig-gamedev/tree/main/libs/zwin32):
   * Updated binaries to the latest versions (D3D12Core, XAudio2, DirectML, dxc compiler etc.)
   * Added latest interfaces to `d3d12.zig` (`IDevice11`, `IGraphicsCommandList9`, etc.)
@@ -19,6 +20,8 @@
   * Upload heap capacity is now a build option (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
 * [zstbi](https://github.com/michal-z/zig-gamedev/tree/main/libs/zstbi):
   * Added support for image writing and resizing (contributed by [Yusuf Bera Ertan](https://github.com/yusdacra))
+* [zmath](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath):
+  * Added `getScaleVec()` and `getRotationQuat()` to `zmath.util` (contributed by [Jack](https://github.com/Jack-Ji))
 
 ## November, December 2022
 * [zgpu](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu):
