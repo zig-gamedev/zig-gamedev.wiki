@@ -1,5 +1,5 @@
 ## January 2023
-* Re-wrote [minimal](https://github.com/michal-z/zig-gamedev/tree/main/samples/minimal) sample application. It now has no dependencies except Win32/D3D12 bindings. It can be run and developed also on **Linux**.
+* Re-wrote [minimal](https://github.com/michal-z/zig-gamedev/tree/main/samples/minimal) sample application. It now has no dependencies except Win32/D3D12 bindings. It can be **run and developed also on Linux**.
 * (Re-)Added [audio playback test](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_playback_test) sample application (DirectX 12, WASAPI)
 * (Re-)Added [audio experiments](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments) sample application (DirectX 12, XAudio2)
 * (Re-)Added [directml convolution test](https://github.com/michal-z/zig-gamedev/tree/main/samples/directml_convolution_test) sample application (DirectX 12, DirectML)
