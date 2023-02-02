@@ -21,6 +21,7 @@
   * Added `dxc` (HLSL shader compiler) binaries for Linux
 * [zd3d12](https://github.com/michal-z/zig-gamedev/tree/main/libs/zd3d12):
   * Upload heap capacity is now a build option (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
+  * Added `IDXGIAdapter3` to `dxgi.zig` (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
 * [zstbi](https://github.com/michal-z/zig-gamedev/tree/main/libs/zstbi):
   * Added support for image writing and resizing (contributed by [Yusuf Bera Ertan](https://github.com/yusdacra))
 * [zmath](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath):
