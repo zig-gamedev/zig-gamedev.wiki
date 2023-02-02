@@ -26,6 +26,7 @@
   * Added support for image writing and resizing (contributed by [Yusuf Bera Ertan](https://github.com/yusdacra))
 * [zmath](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath):
   * Added `getScaleVec()` and `getRotationQuat()` to `zmath.util` (contributed by [Jack](https://github.com/Jack-Ji))
+  * Added `orthographicLhGl()`, `orthographicRhGl()`, `orthographicOffCenterLhGl()`, `orthographicOffCenterRhGl()` and `perspectiveFovLhGl()` (contributed by [castholm](https://github.com/castholm))
 
 ## November, December 2022
 * [zgpu](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgpu):
