@@ -11,7 +11,7 @@
   * Added `getItemRectMax()` and `getItemRectMin()` functions (contributed by [Yusuf Bera Ertan](https://github.com/yusdacra))
   * Updated 'dear imgui' to the latest version (1.89.2)
   * Added `addInputCharactersUTF8()` + some minor fixes (contributed by [Aksel Hjerpbakk](https://github.com/Avokadoen))
-  * Exposed `isMouseDoubleClicked()`, `setKeyboardFocusHere()` and `beginPopupContextWindow()` (contributed by [Aksel Hjerpbakk](https://github.com/Avokadoen))
+  * Exposed `isMouseDoubleClicked()`, `setKeyboardFocusHere()`, `beginPopupContextWindow()` and `setItemDefaultFocus()` (contributed by [Aksel Hjerpbakk](https://github.com/Avokadoen))
   * Exposed `setClipboardText()` and `getClipboardText()` (contributed by [Yusuf Bera Ertan](https://github.com/yusdacra))
 * [zwin32](https://github.com/michal-z/zig-gamedev/tree/main/libs/zwin32):
   * Updated binaries to the latest versions (D3D12Core, XAudio2, DirectML, dxc compiler etc.)
