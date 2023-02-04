@@ -1,4 +1,5 @@
 ## January 2023
+* Released [zphysics](https://github.com/michal-z/zig-gamedev/tree/main/libs/zphysics) v0.0.4
 * Released [Jolt Physics C](https://github.com/michal-z/zig-gamedev/tree/main/libs/zphysics/libs) v0.0.4
 * Modified D3D12 samples so that it is now possible to run and build them also on Linux (Wine + VKD3D-Proton 2.8)
 * Re-wrote [minimal](https://github.com/michal-z/zig-gamedev/tree/main/samples/minimal) sample application. It now has no dependencies except Win32/D3D12 bindings. It can be **run and developed also on Linux**.
