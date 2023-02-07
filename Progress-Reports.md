@@ -1,3 +1,10 @@
+## February 2023
+* Improved and simplified all our build scripts, adapted to the latest Zig build API changes
+* [zgui](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgui):
+  * Exposed advanced primitive reserve/write API (contributed by [Jack](https://github.com/Jack-Ji))
+* [zmath](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath):
+  * Added `prefer_determinism` build option
+
 ## January 2023
 * Released [zphysics](https://github.com/michal-z/zig-gamedev/tree/main/libs/zphysics) v0.0.4
 * Released [Jolt Physics C](https://github.com/michal-z/zig-gamedev/tree/main/libs/zphysics/libs) v0.0.4
