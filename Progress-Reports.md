@@ -1,5 +1,5 @@
 ## February 2023
-* Improved and simplified all our build scripts, adapted to the latest Zig build API changes
+* Improved and simplified all our build scripts, adapted to the latest Zig build API
 * [zgui](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgui):
   * Exposed advanced primitive reserve/write API (contributed by [Jack](https://github.com/Jack-Ji))
 * [zmath](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath):
