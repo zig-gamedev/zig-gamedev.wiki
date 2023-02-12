@@ -8,6 +8,7 @@
   * Added `prefer_determinism` build option
 * [zbullet](https://github.com/michal-z/zig-gamedev/tree/main/libs/zbullet):
   * Added `Body.setCollisionFlags()` (contributed by [Andreas Arvidsson](https://github.com/chip2n))
+  * Added missing friction functions: `setRollingFriction()`, `setSpinningFriction()` and `setAnisotropicFriction()` (contributed by [Andreas Arvidsson](https://github.com/chip2n))
 
 ## January 2023
 * Released [zphysics](https://github.com/michal-z/zig-gamedev/tree/main/libs/zphysics) v0.0.4
