@@ -3,6 +3,7 @@
 * Improved and simplified all our build scripts, adapted to the latest Zig build API
 * [zgui](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgui):
   * Exposed advanced primitive reserve/write API (contributed by [Jack](https://github.com/Jack-Ji))
+  * Exposed `pushTextWrapPos() and `popTextWrapPos()` (contributed by [Aksel Hjerpbakk](https://github.com/Avokadoen))
 * [zmath](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath):
   * Added `prefer_determinism` build option
 
