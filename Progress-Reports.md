@@ -4,6 +4,8 @@
 * [zgui](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgui):
   * Exposed advanced primitive reserve/write API (contributed by [Jack](https://github.com/Jack-Ji))
   * Exposed `pushTextWrapPos()` and `popTextWrapPos()` (contributed by [Aksel Hjerpbakk](https://github.com/Avokadoen))
+  * Exposed API for getting current index from `DrawList` (contributed by [Jack](https://github.com/Jack-Ji))
+  * Exposed API for getting white UV from atlas (contributed by [Jack](https://github.com/Jack-Ji))
 * [zmath](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath):
   * Added `prefer_determinism` build option
 * [zbullet](https://github.com/michal-z/zig-gamedev/tree/main/libs/zbullet):
