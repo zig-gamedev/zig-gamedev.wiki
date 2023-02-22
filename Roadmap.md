@@ -1,7 +1,7 @@
 ## In Progress
-* ***[zflecs]*** - Zig binding for flecs ECS
-* ***[zsdl]*** - Zig binding for SDL 2
-* ***[zopengl]*** - Zig binding for SDL 2
+* ***[zflecs]*** - Zig bindings for flecs ECS
+* ***[zsdl]*** - Zig bindings for SDL 2
+* ***[zopengl]*** - Zig bindings for OpenGL 
 * AMD FSR 2 for DirectX 12 renderer
 * DirectStorage 1.1 bindings
 
