@@ -1,5 +1,6 @@
 ## February 2023
 * Added [zopengl](https://github.com/michal-z/zig-gamedev/tree/main/libs/zopengl) with support for OpenGL 3.3 (Core Profile)
+* Added [zsdl](https://github.com/michal-z/zig-gamedev/tree/main/libs/zsdl) - bindings for SDL2
 * Massive build system refactor, we now compile all packages only once and share artifacts between all sample apps, tests and benchmarks
 * Improved and simplified all our build scripts, adapted to the latest Zig build API
 * [zgui](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgui):
