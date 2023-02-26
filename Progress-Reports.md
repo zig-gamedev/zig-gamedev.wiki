@@ -21,6 +21,8 @@
 * [zmesh](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmesh):
   * Updated [meshoptimizer](https://github.com/zeux/meshoptimizer) to the latest version (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
   * Exposed `simplify()` and `simplifySloppy()` (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
+* [bindless](https://github.com/michal-z/zig-gamedev/tree/main/samples/bindless):
+  * Demo now uses `zmesh.opt.simplifySloppy()` to create LODs
 
 ## January 2023
 * Released [zphysics](https://github.com/michal-z/zig-gamedev/tree/main/libs/zphysics) v0.0.4
