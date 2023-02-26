@@ -21,6 +21,7 @@
   * Added `Image.writeToFn()` (contributed by [foxnne](https://github.com/foxnne))
   * Renamed `Image.init()` -> `Image.loadFromFile()`
   * Renamed `Image.initFromData()` -> `Image.loadFromMemory()`
+  * Updated [stb_image](https://github.com/nothings/stb/blob/master/stb_image.h) to the latest version (2.28)
 * [zmesh](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmesh):
   * Updated [meshoptimizer](https://github.com/zeux/meshoptimizer) to the latest version (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
   * Exposed `simplify()` and `simplifySloppy()` (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
