@@ -14,6 +14,10 @@
 * [zbullet](https://github.com/michal-z/zig-gamedev/tree/main/libs/zbullet):
   * Added `Body.setCollisionFlags()` (contributed by [Andreas Arvidsson](https://github.com/chip2n))
   * Added missing friction functions: `setRollingFriction()`, `setSpinningFriction()` and `setAnisotropicFriction()` (contributed by [Andreas Arvidsson](https://github.com/chip2n))
+* [zstbi](https://github.com/michal-z/zig-gamedev/tree/main/libs/zstbi):
+  * Added `Image.createEmpty()`
+  * Renamed `Image.init()` -> `Image.loadFromFile()`
+  * Renamed `Image.initFromData()` -> `Image.loadFromMemory()` 
 
 ## January 2023
 * Released [zphysics](https://github.com/michal-z/zig-gamedev/tree/main/libs/zphysics) v0.0.4
