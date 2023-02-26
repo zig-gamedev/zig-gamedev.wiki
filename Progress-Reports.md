@@ -16,7 +16,7 @@
   * Added missing friction functions: `setRollingFriction()`, `setSpinningFriction()` and `setAnisotropicFriction()` (contributed by [Andreas Arvidsson](https://github.com/chip2n))
 * [zstbi](https://github.com/michal-z/zig-gamedev/tree/main/libs/zstbi):
   * Added `Image.createEmpty()`
-  * Added `Image.writeToFn()`
+  * Added `Image.writeToFn()` (contributed by [foxnne](https://github.com/foxnne))
   * Renamed `Image.init()` -> `Image.loadFromFile()`
   * Renamed `Image.initFromData()` -> `Image.loadFromMemory()`
 * [zmesh](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmesh):
