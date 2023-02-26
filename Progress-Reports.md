@@ -17,7 +17,10 @@
 * [zstbi](https://github.com/michal-z/zig-gamedev/tree/main/libs/zstbi):
   * Added `Image.createEmpty()`
   * Renamed `Image.init()` -> `Image.loadFromFile()`
-  * Renamed `Image.initFromData()` -> `Image.loadFromMemory()` 
+  * Renamed `Image.initFromData()` -> `Image.loadFromMemory()`
+* [zmesh](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmesh):
+  * Updated [meshoptimizer](https://github.com/zeux/meshoptimizer) to the latest version (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
+  * Exposed `simplify()` and `simplifySloppy()` (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
 
 ## January 2023
 * Released [zphysics](https://github.com/michal-z/zig-gamedev/tree/main/libs/zphysics) v0.0.4
