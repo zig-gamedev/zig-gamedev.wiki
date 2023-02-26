@@ -10,6 +10,7 @@
   * Exposed API for getting white UV from atlas (contributed by [Jack](https://github.com/Jack-Ji))
 * [zmath](https://github.com/michal-z/zig-gamedev/tree/main/libs/zmath):
   * Added `prefer_determinism` build option
+  * Fixed `zmath.inverse()` which returned zero matrix in some cases (contributed by [Jack](https://github.com/Jack-Ji))
 * [zbullet](https://github.com/michal-z/zig-gamedev/tree/main/libs/zbullet):
   * Added `Body.setCollisionFlags()` (contributed by [Andreas Arvidsson](https://github.com/chip2n))
   * Added missing friction functions: `setRollingFriction()`, `setSpinningFriction()` and `setAnisotropicFriction()` (contributed by [Andreas Arvidsson](https://github.com/chip2n))
