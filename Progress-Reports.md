@@ -28,6 +28,7 @@
   * Exposed `simplify()` and `simplifySloppy()` (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
 * [bindless](https://github.com/michal-z/zig-gamedev/tree/main/samples/bindless):
   * Demo now uses `zmesh.opt.simplifySloppy()` to create LODs (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
+  * Demo now uses .DDS textures with pre-generated mipmaps (contributed by [Giuseppe Modarelli](https://github.com/gmodarelli))
 
 ## January 2023
 * Released [zphysics](https://github.com/michal-z/zig-gamedev/tree/main/libs/zphysics) v0.0.4
