@@ -2,7 +2,7 @@
 * Added [zopengl](https://github.com/michal-z/zig-gamedev/tree/main/libs/zopengl) with support for OpenGL 3.3 (Core Profile)
 * Added [zsdl](https://github.com/michal-z/zig-gamedev/tree/main/libs/zsdl) (WIP) - bindings for SDL2
 * Added [zflecs](https://github.com/michal-z/zig-gamedev/tree/main/libs/zflecs) (WIP) - bindings for [flecs](https://github.com/SanderMertens/flecs) ECS
-* Added [minimal sdl](https://github.com/michal-z/zig-gamedev/tree/main/samples/minimal_sdl) sample applications (SDL2 + OpenGL 3.3)
+* Added [minimal sdl](https://github.com/michal-z/zig-gamedev/tree/main/samples/minimal_sdl) sample application (SDL2 + OpenGL 3.3)
 * Massive build system refactor, we now compile all packages only once and share artifacts between all sample apps, tests and benchmarks
 * Improved and simplified all our build scripts, adapted to the latest Zig build API
 * [zgui](https://github.com/michal-z/zig-gamedev/tree/main/libs/zgui):
