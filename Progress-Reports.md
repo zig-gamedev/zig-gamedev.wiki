@@ -1,3 +1,7 @@
+## March 2023
+* [zopengl](https://github.com/michal-z/zig-gamedev/tree/main/libs/zopengl):
+  * Added support for OpenGL ES 2.0 (contributed by [Chris Heyes](https://github.com/hazeycode))
+
 ## February 2023
 * Added [zopengl](https://github.com/michal-z/zig-gamedev/tree/main/libs/zopengl) with support for OpenGL 3.3 (Core Profile)
 * Added [zsdl](https://github.com/michal-z/zig-gamedev/tree/main/libs/zsdl) (WIP) - bindings for SDL2
