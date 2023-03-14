@@ -41,7 +41,7 @@
 * Released [zphysics](https://github.com/michal-z/zig-gamedev/tree/main/libs/zphysics) v0.0.4
 * Released [Jolt Physics C](https://github.com/michal-z/zig-gamedev/tree/main/libs/zphysics/libs) v0.0.4
 * Modified D3D12 samples so that it is now possible to run and build them also on Linux (Wine + VKD3D-Proton 2.8)
-* Re-wrote [minimal](https://github.com/michal-z/zig-gamedev/tree/main/samples/minimal) sample application. It now has no dependencies except Win32/D3D12 bindings. It can be **run and developed also on Linux**.
+* Re-wrote [minimal d3d12](https://github.com/michal-z/zig-gamedev/tree/main/samples/minimal_d3d12) sample application. It now has no dependencies except Win32/D3D12 bindings. It can be **run and developed also on Linux**.
 * (Re-)Added [audio playback test](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_playback_test) sample application (DirectX 12, WASAPI)
 * (Re-)Added [audio experiments](https://github.com/michal-z/zig-gamedev/tree/main/samples/audio_experiments) sample application (DirectX 12, XAudio2)
 * (Re-)Added [directml convolution test](https://github.com/michal-z/zig-gamedev/tree/main/samples/directml_convolution_test) sample application (DirectX 12, DirectML)
@@ -205,7 +205,7 @@
 * [zenet](https://github.com/michal-z/zig-gamedev/tree/main/libs/zenet) released (cross-platform and standalone)
 * [ztracy](https://github.com/michal-z/zig-gamedev/tree/main/libs/ztracy) now exposes full Tracy profiler C API and is easier to use (cross-platform and standalone)
 * Added [procedural mesh](https://github.com/michal-z/zig-gamedev/tree/main/samples/procedural_mesh) sample application
-* Added [minimal](https://github.com/michal-z/zig-gamedev/tree/main/samples/minimal) sample application
+* Added [minimal d3d12](https://github.com/michal-z/zig-gamedev/tree/main/samples/minimal_d3d12) sample application
 * Added [network_test](https://github.com/michal-z/zig-gamedev/tree/main/samples/network_test) sample application
 * Completed [intro 6](https://github.com/michal-z/zig-gamedev/blob/main/samples/intro) sample application
 * Added top level 'test step', `zig build test` runs all project tests
